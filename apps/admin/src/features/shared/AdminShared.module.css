@@ -1,0 +1,60 @@
+.page {
+  padding: 24px 28px 48px;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 26px;
+  letter-spacing: var(--tracking-tight);
+  margin: 0 0 6px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: var(--ink-500);
+  margin: 0 0 18px;
+}
+
+.error {
+  color: var(--red-700, #b42318);
+  font-size: 14px;
+  margin: 0;
+}
+
+.loading,
+.denied {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 24px;
+  text-align: center;
+  color: var(--ink-500);
+}
+
+.denied h1 {
+  font-family: var(--font-display);
+  font-size: 24px;
+  color: var(--ink-900);
+  margin: 0;
+}
+
+.comingSoon {
+  border: 1px solid var(--ink-150);
+  border-radius: 14px;
+  padding: 18px;
+  background: #fff;
+  color: var(--ink-500);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.comingSoon p {
+  margin: 0 0 8px;
+}
+
+.comingSoon p:last-child {
+  margin-bottom: 0;
+}
