@@ -1,0 +1,16 @@
+{
+  "name": "@codejam/observability",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@apollo/client": "^4.2.3",
+    "@sentry/react": "^9.47.0"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  }
+}
