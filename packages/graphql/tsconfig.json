@@ -4,5 +4,5 @@
   "compilerOptions": {
     "types": ["vite/client"]
   },
-  "exclude": ["src/**/*.test.ts", "src/**/*.test.tsx", "src/generated/**"]
+  "exclude": ["src/generated/**"]
 }
