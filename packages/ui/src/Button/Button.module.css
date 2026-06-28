@@ -1,0 +1,34 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: var(--tap-min);
+  padding: 11px 18px;
+  border: none;
+  border-radius: var(--radius-md);
+  font-family: var(--font-text);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-base);
+  cursor: pointer;
+  transition: transform var(--dur-fast) var(--ease-standard);
+}
+
+.button:active {
+  transform: scale(0.97);
+}
+
+.primary {
+  background: var(--intent-primary);
+  color: var(--text-inverse);
+}
+
+.accent {
+  background: var(--brand-accent);
+  color: var(--text-inverse);
+}
+
+.ghost {
+  background: transparent;
+  color: var(--text-primary);
+  border: 1.5px solid var(--border-strong);
+}

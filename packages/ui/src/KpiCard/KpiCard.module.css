@@ -1,0 +1,15 @@
+.label {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.value {
+  font-family: var(--font-display);
+  font-weight: var(--weight-bold);
+  font-size: 28px;
+  margin: 3px 0 1px;
+}
+
+.delta {
+  font-size: var(--text-xs);
+}

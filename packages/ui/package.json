@@ -1,0 +1,17 @@
+{
+  "name": "@codejam/ui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@codejam/data": "0.1.0",
+    "@codejam/fp": "0.1.0",
+    "@codejam/icons": "0.1.0"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  }
+}
