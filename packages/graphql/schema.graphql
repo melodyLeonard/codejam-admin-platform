@@ -1,0 +1,368 @@
+type StudioKpi {
+  label: String!
+  value: String!
+  delta: String!
+  deltaColor: String!
+}
+
+type StudioChartBar {
+  height: String!
+  color: String!
+}
+
+type StudioAttentionItem {
+  label: String!
+  tone: String!
+  href: String
+}
+
+type StudioTopCourse {
+  title: String!
+  revenue: String!
+  width: String!
+  color: String!
+  meta: String!
+}
+
+type StudioFunnelStep {
+  label: String!
+  value: String!
+  width: String!
+}
+
+type StudioTrafficSource {
+  label: String!
+  pct: String!
+  width: String!
+}
+
+type StudioActivityItem {
+  icon: String!
+  color: String!
+  text: String!
+  time: String!
+}
+
+type StudioOverview {
+  kpis: [StudioKpi!]!
+  chartBars: [StudioChartBar!]!
+  attentionItems: [StudioAttentionItem!]!
+  topCourses: [StudioTopCourse!]!
+  funnel: [StudioFunnelStep!]!
+  traffic: [StudioTrafficSource!]!
+  activity: [StudioActivityItem!]!
+}
+
+type StudioContentItem {
+  title: String!
+  icon: String!
+  tint: String!
+  ink: String!
+  lessons: String!
+  students: String!
+  rating: String!
+  revenue: String!
+  status: String!
+  statusBg: String!
+  statusFg: String!
+}
+
+type StudioContent {
+  tabs: [String!]!
+  items: [StudioContentItem!]!
+}
+
+type StudioStudentItem {
+  initials: String!
+  tint: String!
+  ink: String!
+  name: String!
+  course: String!
+  progress: String!
+  barColor: String!
+  lastActive: String!
+  lastColor: String!
+}
+
+type StudioStudents {
+  total: String!
+  tabs: [String!]!
+  items: [StudioStudentItem!]!
+}
+
+type StudioEarningsSummary {
+  balance: String!
+  thisMonth: String!
+  monthDelta: String!
+  lifetime: String!
+  lifetimeMeta: String!
+}
+
+type StudioPayoutAccount {
+  bank: String!
+  bankCode: String!
+  name: String!
+  accountNumber: String!
+  autoWithdraw: Boolean!
+}
+
+type PaystackBank {
+  name: String!
+  code: String!
+  slug: String!
+}
+
+type ResolvedBankAccount {
+  accountNumber: String!
+  accountName: String!
+  bankCode: String!
+}
+
+input UpdateStudioPayoutInput {
+  bankCode: String!
+  bankName: String!
+  accountNumber: String!
+  accountName: String!
+}
+
+type StudioTransactionItem {
+  label: String!
+  sub: String!
+  amount: String!
+  tone: String!
+}
+
+type StudioEarnings {
+  summary: StudioEarningsSummary!
+  monthBars: [StudioChartBar!]!
+  transactions: [StudioTransactionItem!]!
+  payout: StudioPayoutAccount!
+}
+
+type EditorChapter {
+  id: String!
+  label: String!
+  position: Float!
+}
+
+type RecordingEditorConfig {
+  id: String!
+  headerTitle: String!
+  title: String!
+  addTo: String!
+  videoUrl: String!
+  trimIn: Float!
+  trimOut: Float!
+  waveform: [Float!]!
+  chapters: [EditorChapter!]!
+  visibilityOptions: [String!]!
+  releaseOptions: [String!]!
+  defaultVisibility: String!
+  defaultRelease: String!
+  autoCaptions: Boolean!
+  status: String!
+}
+
+type StudioSeries {
+  id: ID!
+  title: String!
+  category: String!
+  level: String!
+  description: String!
+  pricingModel: String!
+  priceCents: Int
+  certificateEnabled: Boolean!
+  status: String!
+}
+
+input CreateSeriesInput {
+  title: String!
+  category: String!
+  level: String!
+  description: String!
+  pricingModel: String!
+  priceCents: Int
+  certificateEnabled: Boolean
+}
+
+input SaveRecordingDraftInput {
+  id: String!
+  title: String
+  trimIn: Float
+  trimOut: Float
+  chapters: [EditorChapterInput!]
+  defaultVisibility: String
+  defaultRelease: String
+  autoCaptions: Boolean
+}
+
+input EditorChapterInput {
+  id: String!
+  label: String!
+  position: Float!
+}
+
+type Course {
+  id: String!
+  title: String!
+  mentor: String!
+  lessons: Int!
+  duration: String!
+  rating: String!
+  reviews: String!
+  price: String!
+  category: String!
+  icon: String!
+  tint: String!
+  ink: String!
+}
+
+type ExploreCourses {
+  filters: [String!]!
+  items: [Course!]!
+}
+
+type ExploreHeroFeatured {
+  eyebrow: String!
+  title: String!
+  description: String!
+  primaryCta: String!
+  secondaryCta: String!
+  enrollPath: String!
+  path: String!
+}
+
+type ExploreHeroLiveNow {
+  title: String!
+  mentor: String!
+  cta: String!
+  path: String!
+}
+
+type ExploreHero {
+  featured: ExploreHeroFeatured!
+  liveNow: ExploreHeroLiveNow!
+}
+
+type User {
+  id: ID!
+  email: String!
+  name: String!
+  role: String!
+}
+
+type PaymentIntent {
+  id: ID!
+  reference: String!
+  amountCents: Int!
+  currency: String!
+  authorizationUrl: String!
+  accessCode: String!
+}
+
+type Purchase {
+  id: ID!
+  productType: String!
+  productId: String!
+  amountCents: Int!
+  status: String!
+  createdAt: String!
+}
+
+type Enrollment {
+  id: ID!
+  productType: String!
+  productId: String!
+  status: String!
+  createdAt: String!
+}
+
+type LedgerEntry {
+  id: ID!
+  journalId: ID!
+  accountId: String!
+  accountName: String!
+  amountCents: Int!
+  side: String!
+  paystackReference: String
+  createdAt: String!
+}
+
+type PaystackReconciliationRow {
+  reference: String!
+  amountCents: Int!
+  ledgerDebitCents: Int!
+  status: String!
+  createdAt: String!
+}
+
+input CreatePaymentIntentInput {
+  productType: String!
+  productId: String!
+  email: String!
+}
+
+input ConfirmPaymentInput {
+  reference: String!
+}
+
+type SearchCourseHit {
+  id: String!
+  title: String!
+  mentor: String!
+  lessons: Int!
+  duration: String!
+  rating: String!
+  reviews: String!
+  price: String!
+  category: String!
+  icon: String!
+  tint: String!
+  ink: String!
+}
+
+type SearchMentorHit {
+  id: String!
+  name: String!
+  role: String!
+  rating: String!
+  reviews: String!
+  tint: String!
+  ink: String!
+  courseIds: [String!]!
+}
+
+type SearchResults {
+  query: String!
+  courses: [SearchCourseHit!]!
+  mentors: [SearchMentorHit!]!
+}
+
+type Query {
+  studioOverview: StudioOverview!
+  studioContent: StudioContent!
+  studioStudents: StudioStudents!
+  studioEarnings: StudioEarnings!
+  recordingEditor(id: String!): RecordingEditorConfig!
+  exploreCourses: ExploreCourses!
+  exploreHero: ExploreHero!
+  course(id: String!): Course
+  me: User
+  myPurchases: [Purchase!]!
+  myEnrollments: [Enrollment!]!
+  ledgerJournal: [LedgerEntry!]!
+  paystackReconciliation: [PaystackReconciliationRow!]!
+  paystackBanks: [PaystackBank!]!
+  resolveBankAccount(accountNumber: String!, bankCode: String!): ResolvedBankAccount!
+  search(query: String!): SearchResults!
+}
+
+type Mutation {
+  createSeries(input: CreateSeriesInput!): StudioSeries!
+  publishSeries(id: ID!): StudioSeries!
+  saveRecordingDraft(input: SaveRecordingDraftInput!): RecordingEditorConfig!
+  releaseRecording(id: String!): RecordingEditorConfig!
+  createPaymentIntent(input: CreatePaymentIntentInput!): PaymentIntent!
+  confirmPayment(input: ConfirmPaymentInput!): Purchase!
+  updateStudioPayout(input: UpdateStudioPayoutInput!): StudioPayoutAccount!
+}
