@@ -1,0 +1,19 @@
+{
+  "id": "tunde",
+  "name": "Tunde Olawale",
+  "firstName": "Tunde",
+  "initials": "TO",
+  "role": "Senior Frontend Engineer · Lagos · teaches Web Dev",
+  "rating": "4.9",
+  "reviews": "312",
+  "students": "1,284",
+  "series": "8",
+  "hours": "120h",
+  "bio": "9 years building products at scale. I teach the way I wish I had learned — projects first, jargon last. 1,200+ students have shipped real apps with me.",
+  "tint": "#fdecd7",
+  "ink": "#b9630a",
+  "hourlyRate": "₦8,000",
+  "bookDays": ["Mon", "Wed", "Fri"],
+  "bookSlots": ["4pm", "5pm", "6pm"],
+  "courseIds": ["js", "react"]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "adaeze",
+  "name": "Adaeze Nkemdi",
+  "firstName": "Adaeze",
+  "initials": "AD",
+  "role": "Backend Engineer · Lagos · teaches Node & APIs",
+  "rating": "4.7",
+  "reviews": "134",
+  "students": "690",
+  "series": "5",
+  "hours": "60h",
+  "bio": "Backend engineer who loves a clean API. I teach the boring-but-vital parts well.",
+  "tint": "#dbe9fb",
+  "ink": "#054ea0",
+  "hourlyRate": "₦8,000",
+  "bookDays": ["Mon", "Wed", "Fri"],
+  "bookSlots": ["4pm", "5pm", "6pm"],
+  "courseIds": ["node"]
+}

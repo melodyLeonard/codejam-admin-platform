@@ -1,0 +1,57 @@
+{
+  "tabs": ["Series", "Bootcamps", "Single videos"],
+  "items": [
+    {
+      "title": "JavaScript Mastery",
+      "icon": "brand-javascript",
+      "tint": "#fdecd7",
+      "ink": "#b9630a",
+      "lessons": "12 lessons",
+      "students": "412",
+      "rating": "4.9",
+      "revenue": "₦4.2M",
+      "status": "Published",
+      "statusBg": "var(--green-100)",
+      "statusFg": "var(--green-700)"
+    },
+    {
+      "title": "React from Scratch",
+      "icon": "brand-react",
+      "tint": "#fdecd7",
+      "ink": "#b9630a",
+      "lessons": "18 lessons",
+      "students": "310",
+      "rating": "4.8",
+      "revenue": "₦3.1M",
+      "status": "Published",
+      "statusBg": "var(--green-100)",
+      "statusFg": "var(--green-700)"
+    },
+    {
+      "title": "Node & APIs",
+      "icon": "brand-nodejs",
+      "tint": "#dbe9fb",
+      "ink": "#054ea0",
+      "lessons": "14 lessons",
+      "students": "180",
+      "rating": "4.7",
+      "revenue": "₦1.6M",
+      "status": "Published",
+      "statusBg": "var(--green-100)",
+      "statusFg": "var(--green-700)"
+    },
+    {
+      "title": "TypeScript Essentials",
+      "icon": "brand-typescript",
+      "tint": "#e8ecf8",
+      "ink": "#273089",
+      "lessons": "6 lessons",
+      "students": "—",
+      "rating": "—",
+      "revenue": "—",
+      "status": "Draft",
+      "statusBg": "var(--ink-100)",
+      "statusFg": "var(--ink-500)"
+    }
+  ]
+}

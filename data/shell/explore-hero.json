@@ -1,0 +1,17 @@
+{
+  "featured": {
+    "eyebrow": "FEATURED BOOTCAMP",
+    "title": "Full-Stack Web Dev in 8 weeks",
+    "description": "Live mentor sessions, real projects, and recordings you keep — cohort starts Monday.",
+    "primaryCta": "Enroll now",
+    "secondaryCta": "View syllabus",
+    "enrollPath": "/checkout?item=bootcamp",
+    "path": "/bootcamp"
+  },
+  "liveNow": {
+    "title": "React Hooks deep-dive",
+    "mentor": "Adaeze N. · 214 watching",
+    "cta": "Join stream",
+    "path": "/live/room"
+  }
+}

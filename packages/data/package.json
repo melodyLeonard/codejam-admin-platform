@@ -1,0 +1,15 @@
+{
+  "name": "@codejam/data",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./studio": "./src/studio/index.ts",
+    "./explore": "./src/explore/index.ts"
+  },
+  "dependencies": {
+    "@codejam/fp": "0.1.0",
+    "@codejam/icons": "0.1.0"
+  }
+}

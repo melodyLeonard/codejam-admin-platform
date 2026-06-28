@@ -1,0 +1,63 @@
+{
+  "hero": {
+    "title": "React Hooks deep-dive",
+    "mentor": "Adaeze Nkemdi",
+    "viewers": 214,
+    "roomPath": "/live/room"
+  },
+  "upNext": [
+    {
+      "day": "WED",
+      "date": "02",
+      "title": "CSS layout · Bootcamp Wk1",
+      "mentor": "Adaeze Nkemdi",
+      "time": "6:00pm WAT",
+      "registered": 214,
+      "tint": "var(--o-500)"
+    },
+    {
+      "day": "FRI",
+      "date": "04",
+      "title": "JS interview Q&A",
+      "mentor": "Tunde Olawale",
+      "time": "5:00pm WAT",
+      "registered": 88,
+      "tint": "var(--b-600)"
+    },
+    {
+      "day": "MON",
+      "date": "07",
+      "title": "Python data clinic",
+      "mentor": "Ada Nwosu",
+      "time": "4:00pm WAT",
+      "registered": 46,
+      "tint": "var(--green-600)"
+    }
+  ],
+  "past": [
+    {
+      "title": "Intro to React components",
+      "mentor": "Tunde Olawale",
+      "meta": "24 Jun · 46:12",
+      "tint": "#fdecd7",
+      "ink": "#b9630a",
+      "roomPath": "/live/room"
+    },
+    {
+      "title": "SQL joins, visually",
+      "mentor": "Ada Nwosu",
+      "meta": "20 Jun · 38:40",
+      "tint": "#dbe9fb",
+      "ink": "#054ea0",
+      "roomPath": "/live/room"
+    },
+    {
+      "title": "Figma autolayout",
+      "mentor": "Bisi Adeyemi",
+      "meta": "18 Jun · 29:05",
+      "tint": "#e8ecf8",
+      "ink": "#273089",
+      "roomPath": "/live/room"
+    }
+  ]
+}

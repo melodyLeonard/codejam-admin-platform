@@ -1,0 +1,50 @@
+{
+  "total": "1,284",
+  "tabs": ["All", "JS Mastery", "Bootcamp", "At risk"],
+  "items": [
+    {
+      "initials": "CO",
+      "tint": "#fdecd7",
+      "ink": "#b9630a",
+      "name": "Chidi Okeke",
+      "course": "JavaScript Mastery",
+      "progress": "35%",
+      "barColor": "var(--green-600)",
+      "lastActive": "2h ago",
+      "lastColor": "var(--ink-500)"
+    },
+    {
+      "initials": "NA",
+      "tint": "#dbe9fb",
+      "ink": "#054ea0",
+      "name": "Ngozi Ama",
+      "course": "React Bootcamp · Wk3",
+      "progress": "80%",
+      "barColor": "var(--green-600)",
+      "lastActive": "10m ago",
+      "lastColor": "var(--ink-500)"
+    },
+    {
+      "initials": "IF",
+      "tint": "#d0e8d0",
+      "ink": "#27500a",
+      "name": "Ifeoma Eze",
+      "course": "JavaScript Mastery",
+      "progress": "62%",
+      "barColor": "var(--green-600)",
+      "lastActive": "1d ago",
+      "lastColor": "var(--ink-500)"
+    },
+    {
+      "initials": "EU",
+      "tint": "#e8ecf8",
+      "ink": "#273089",
+      "name": "Emeka Udo",
+      "course": "JavaScript Mastery",
+      "progress": "10%",
+      "barColor": "var(--o-500)",
+      "lastActive": "8d ago",
+      "lastColor": "var(--o-700)"
+    }
+  ]
+}

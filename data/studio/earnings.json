@@ -1,0 +1,52 @@
+{
+  "summary": {
+    "balance": "₦612,400",
+    "thisMonth": "₦840,000",
+    "monthDelta": "+12% vs last month",
+    "lifetime": "₦7.2M",
+    "lifetimeMeta": "1,284 students · since Jan 2024"
+  },
+  "monthBars": [
+    { "height": "45%", "color": "var(--ink-150)" },
+    { "height": "60%", "color": "var(--ink-150)" },
+    { "height": "52%", "color": "var(--ink-150)" },
+    { "height": "70%", "color": "var(--ink-150)" },
+    { "height": "65%", "color": "var(--ink-150)" },
+    { "height": "82%", "color": "var(--green-600)" },
+    { "height": "90%", "color": "var(--green-600)" },
+    { "height": "78%", "color": "var(--green-600)" }
+  ],
+  "transactions": [
+    {
+      "label": "Enrollment · JS Mastery",
+      "sub": "Chidi Okeke",
+      "amount": "+₦14,512",
+      "tone": "positive"
+    },
+    {
+      "label": "Bootcamp · seat 24",
+      "sub": "Ngozi Ama",
+      "amount": "+₦120,000",
+      "tone": "positive"
+    },
+    {
+      "label": "Payout to GTBank ****12",
+      "sub": "Weekly auto-withdraw",
+      "amount": "−₦400,000",
+      "tone": "negative"
+    },
+    {
+      "label": "Platform fee (15%)",
+      "sub": "JS Mastery",
+      "amount": "−₦2,176",
+      "tone": "neutral"
+    }
+  ],
+  "payout": {
+    "bank": "GTBank · ****12",
+    "bankCode": "058",
+    "name": "Tunde Olawale",
+    "accountNumber": "0123456712",
+    "autoWithdraw": true
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "filters": ["All", "Web", "Data", "Mobile", "Design"],
+  "items": [
+    { "id": "js", "title": "JavaScript Mastery", "mentor": "Tunde Olawale", "lessons": 12, "duration": "6h 20m", "rating": "4.9", "reviews": "312", "price": "₦15,000", "category": "Web", "icon": "brand-javascript", "tint": "#fdecd7", "ink": "#b9630a" },
+    { "id": "py", "title": "Python for Data", "mentor": "Ada Nwosu", "lessons": 20, "duration": "9h 10m", "rating": "4.8", "reviews": "420", "price": "Free", "category": "Data", "icon": "brand-python", "tint": "#dbe9fb", "ink": "#054ea0" },
+    { "id": "ui", "title": "UI Design Basics", "mentor": "Bisi Adeyemi", "lessons": 9, "duration": "4h 05m", "rating": "5.0", "reviews": "88", "price": "₦8,000", "category": "Design", "icon": "palette", "tint": "#e8ecf8", "ink": "#273089" },
+    { "id": "flutter", "title": "Flutter Apps", "mentor": "Emeka Udo", "lessons": 15, "duration": "7h 40m", "rating": "4.7", "reviews": "156", "price": "₦12,000", "category": "Mobile", "icon": "device-mobile", "tint": "#d0e8d0", "ink": "#27500a" },
+    { "id": "react", "title": "React from Scratch", "mentor": "Tunde Olawale", "lessons": 18, "duration": "8h 30m", "rating": "4.8", "reviews": "210", "price": "₦20,000", "category": "Web", "icon": "brand-react", "tint": "#fdecd7", "ink": "#b9630a" },
+    { "id": "node", "title": "Node & APIs", "mentor": "Adaeze Nkemdi", "lessons": 14, "duration": "6h 50m", "rating": "4.7", "reviews": "134", "price": "₦18,000", "category": "Web", "icon": "brand-nodejs", "tint": "#dbe9fb", "ink": "#054ea0" }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "tabs": ["All", "Drafts", "Released"],
+  "items": [
+    {
+      "id": "react-hooks-deep-dive",
+      "title": "React Hooks deep-dive · 1 Jul",
+      "meta": "58:40 · 214 attended",
+      "tint": "#fdecd7",
+      "ink": "#b9630a",
+      "status": "Needs edit",
+      "badgeBg": "var(--o-500)",
+      "badgeFg": "#fff",
+      "border": "1.5px solid var(--o-500)",
+      "background": "var(--o-50)",
+      "btnLabel": "Edit",
+      "btnBg": "var(--ink-900)",
+      "btnFg": "#fff",
+      "btnBorder": "none"
+    },
+    {
+      "id": "css-layout-wk1",
+      "title": "CSS Layout live · Wk1",
+      "meta": "42:10 · added to Bootcamp Wk1",
+      "tint": "#dbe9fb",
+      "ink": "#054ea0",
+      "status": "Released",
+      "badgeBg": "var(--green-100)",
+      "badgeFg": "var(--green-700)",
+      "border": "1px solid var(--ink-150)",
+      "background": "#fff",
+      "btnLabel": "Edit",
+      "btnBg": "none",
+      "btnFg": "var(--ink-900)",
+      "btnBorder": "1.5px solid var(--ink-900)"
+    },
+    {
+      "id": "js-qa-28-jun",
+      "title": "JS Q&A office hours · 28 Jun",
+      "meta": "31:05 · draft",
+      "tint": "#e8ecf8",
+      "ink": "#273089",
+      "status": "Draft",
+      "badgeBg": "var(--ink-100)",
+      "badgeFg": "var(--ink-500)",
+      "border": "1px solid var(--ink-150)",
+      "background": "#fff",
+      "btnLabel": "Edit",
+      "btnBg": "none",
+      "btnFg": "var(--ink-900)",
+      "btnBorder": "1.5px solid var(--ink-900)"
+    }
+  ],
+  "uploadHint": "Recordings appear here automatically after a live class ends · or upload an external recording"
+}

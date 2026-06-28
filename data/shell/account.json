@@ -1,0 +1,18 @@
+{
+  "memberSince": "Mar 2026",
+  "goal": "Become a full-stack developer",
+  "stats": {
+    "watched": "18h",
+    "certificates": "2",
+    "courses": "5",
+    "streak": "3🔥"
+  },
+  "paymentMethod": {
+    "label": "Visa ending 4242",
+    "expires": "08/27"
+  },
+  "purchases": [
+    { "title": "Python for Data", "amountKey": "free" },
+    { "title": "React from Scratch", "amount": "₦20,000" }
+  ]
+}

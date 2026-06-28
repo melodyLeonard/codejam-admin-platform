@@ -1,0 +1,54 @@
+{
+  "greeting": "Welcome back, Chidi",
+  "streak": "3-day streak · keep it going",
+  "continueCards": [
+    {
+      "id": "js",
+      "title": "JavaScript Mastery",
+      "icon": "brand-javascript",
+      "tint": "#fdecd7",
+      "ink": "#b9630a",
+      "progress": "17%",
+      "subtitle": "Lesson 2 of 12 · resume",
+      "path": "/series/js"
+    },
+    {
+      "id": "bootcamp",
+      "title": "Full-Stack Bootcamp",
+      "icon": "rocket",
+      "tint": "#fdecd7",
+      "ink": "#b9630a",
+      "progress": "15%",
+      "subtitle": "Week 1 · next live Wed 6pm",
+      "path": "/bootcamp"
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "boot-live",
+      "day": "WED",
+      "date": "02",
+      "tint": "#f2890f",
+      "title": "Bootcamp · CSS layout live",
+      "time": "6:00pm · with Adaeze",
+      "cta": "Remind",
+      "path": "/live"
+    },
+    {
+      "id": "qa",
+      "day": "FRI",
+      "date": "04",
+      "tint": "#0661c6",
+      "title": "Q&A: JS interviews",
+      "time": "5:00pm · Tunde O.",
+      "cta": "Remind",
+      "path": "/live"
+    }
+  ],
+  "stats": [
+    { "value": "18h", "label": "watched", "color": "var(--ink-900)" },
+    { "value": "2", "label": "certificates", "color": "var(--green-600)" },
+    { "value": "5", "label": "courses", "color": "var(--ink-900)" },
+    { "value": "3", "label": "day streak", "color": "var(--o-600)" }
+  ]
+}

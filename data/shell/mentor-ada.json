@@ -1,0 +1,19 @@
+{
+  "id": "ada",
+  "name": "Ada Nwosu",
+  "firstName": "Ada",
+  "initials": "AN",
+  "role": "Data Scientist · Abuja · teaches Python & Data",
+  "rating": "4.8",
+  "reviews": "420",
+  "students": "2,010",
+  "series": "6",
+  "hours": "95h",
+  "bio": "Data scientist turned teacher. I make statistics and Python feel obvious, one notebook at a time.",
+  "tint": "#dbe9fb",
+  "ink": "#054ea0",
+  "hourlyRate": "₦8,000",
+  "bookDays": ["Mon", "Wed", "Fri"],
+  "bookSlots": ["4pm", "5pm", "6pm"],
+  "courseIds": ["py"]
+}

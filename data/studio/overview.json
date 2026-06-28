@@ -1,0 +1,47 @@
+{
+  "kpis": [
+    { "label": "Students", "value": "1,284", "delta": "+42 this week", "deltaColor": "var(--green-600)" },
+    { "label": "Earnings (mo)", "value": "₦840k", "delta": "+12%", "deltaColor": "var(--green-600)" },
+    { "label": "Watch hours", "value": "6,210", "delta": "last 30d", "deltaColor": "var(--ink-400)" },
+    { "label": "Rating", "value": "★ 4.9", "delta": "312 reviews", "deltaColor": "var(--ink-400)" }
+  ],
+  "chartBars": [
+    { "height": "40%", "color": "var(--ink-150)" },
+    { "height": "60%", "color": "var(--ink-150)" },
+    { "height": "75%", "color": "var(--brand-accent)" },
+    { "height": "50%", "color": "var(--ink-150)" },
+    { "height": "85%", "color": "var(--ink-150)" },
+    { "height": "95%", "color": "var(--brand-accent)" },
+    { "height": "70%", "color": "var(--ink-150)" },
+    { "height": "55%", "color": "var(--ink-150)" }
+  ],
+  "attentionItems": [
+    { "label": "2 recordings ready to edit & release", "tone": "accent", "href": "/studio/recordings" },
+    { "label": "8 unanswered questions", "tone": "warning" },
+    { "label": "Next live class in 3h", "tone": "success" }
+  ],
+  "topCourses": [
+    { "title": "JavaScript Mastery", "revenue": "₦420k", "width": "92%", "color": "var(--brand-accent)", "meta": "312 students · 4.9★" },
+    { "title": "React from Scratch", "revenue": "₦310k", "width": "78%", "color": "var(--brand-learning)", "meta": "210 students · 4.8★" },
+    { "title": "Full-Stack Bootcamp", "revenue": "₦280k", "width": "68%", "color": "var(--green-600)", "meta": "24 seats · cohort 3" },
+    { "title": "Node & APIs", "revenue": "₦145k", "width": "45%", "color": "var(--ink-300)", "meta": "134 students · 4.7★" }
+  ],
+  "funnel": [
+    { "label": "Course views", "value": "8,420", "width": "100%" },
+    { "label": "Previews started", "value": "3,180", "width": "62%" },
+    { "label": "Enrolled", "value": "1,284", "width": "34%" },
+    { "label": "Completed", "value": "820", "width": "21%" }
+  ],
+  "traffic": [
+    { "label": "Explore / search", "pct": "46%", "width": "46%" },
+    { "label": "Mentor profile", "pct": "27%", "width": "27%" },
+    { "label": "Direct link", "pct": "18%", "width": "18%" },
+    { "label": "Boost / featured", "pct": "9%", "width": "9%" }
+  ],
+  "activity": [
+    { "icon": "user-plus", "color": "var(--green-600)", "text": "Ngozi A. enrolled in React from Scratch", "time": "12m ago" },
+    { "icon": "star-filled", "color": "var(--amber-500)", "text": "New 5★ review on JavaScript Mastery", "time": "1h ago" },
+    { "icon": "message-2", "color": "var(--b-600)", "text": "Ifeoma asked a question on Lesson 2", "time": "3h ago" },
+    { "icon": "cash", "color": "var(--green-600)", "text": "Payout of ₦400,000 completed", "time": "yesterday" }
+  ]
+}

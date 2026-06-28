@@ -1,0 +1,62 @@
+{
+  "react-hooks-deep-dive": {
+    "id": "react-hooks-deep-dive",
+    "headerTitle": "Editing · React Hooks deep-dive · 1 Jul",
+    "title": "React Hooks deep-dive",
+    "addTo": "React Bootcamp · Wk3",
+    "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "trimIn": 0.08,
+    "trimOut": 0.94,
+    "waveform": [40, 70, 90, 55, 80, 35, 65, 95, 50, 75, 45, 85, 60, 72, 48, 88, 62, 78, 54, 82],
+    "chapters": [
+      { "id": "intro", "label": "Intro", "position": 0.1 },
+      { "id": "use-state", "label": "useState", "position": 0.34 },
+      { "id": "use-effect", "label": "useEffect", "position": 0.62 }
+    ],
+    "visibilityOptions": ["Enrolled", "Public", "Paid"],
+    "releaseOptions": ["Now", "Schedule"],
+    "defaultVisibility": "Enrolled",
+    "defaultRelease": "Now",
+    "autoCaptions": true
+  },
+  "css-layout-wk1": {
+    "id": "css-layout-wk1",
+    "headerTitle": "Editing · CSS Layout live · Wk1",
+    "title": "CSS Layout live · Wk1",
+    "addTo": "React Bootcamp · Wk1",
+    "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+    "trimIn": 0.05,
+    "trimOut": 0.92,
+    "waveform": [35, 55, 80, 60, 45, 70, 90, 40, 65, 85, 50, 75, 58, 68, 42, 78, 55, 72, 48, 80],
+    "chapters": [
+      { "id": "intro", "label": "Intro", "position": 0.08 },
+      { "id": "flexbox", "label": "Flexbox", "position": 0.38 },
+      { "id": "grid", "label": "Grid", "position": 0.65 }
+    ],
+    "visibilityOptions": ["Enrolled", "Public", "Paid"],
+    "releaseOptions": ["Now", "Schedule"],
+    "defaultVisibility": "Enrolled",
+    "defaultRelease": "Now",
+    "autoCaptions": true
+  },
+  "js-qa-28-jun": {
+    "id": "js-qa-28-jun",
+    "headerTitle": "Editing · JS Q&A office hours · 28 Jun",
+    "title": "JS Q&A office hours · 28 Jun",
+    "addTo": "JavaScript Mastery · Office hours",
+    "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+    "trimIn": 0.1,
+    "trimOut": 0.88,
+    "waveform": [50, 65, 40, 75, 55, 85, 45, 70, 60, 80, 35, 68, 52, 78, 48, 72, 58, 82, 44, 76],
+    "chapters": [
+      { "id": "intro", "label": "Intro", "position": 0.12 },
+      { "id": "closures", "label": "Closures Q&A", "position": 0.4 },
+      { "id": "async", "label": "Async patterns", "position": 0.7 }
+    ],
+    "visibilityOptions": ["Enrolled", "Public", "Paid"],
+    "releaseOptions": ["Now", "Schedule"],
+    "defaultVisibility": "Public",
+    "defaultRelease": "Schedule",
+    "autoCaptions": false
+  }
+}

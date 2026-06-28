@@ -1,0 +1,53 @@
+{
+  "id": "bootcamp",
+  "eyebrow": "8-WEEK COHORT BOOTCAMP",
+  "title": "Full-Stack Web Development",
+  "meta": [
+    { "icon": "calendar-event", "label": "Starts Mon, 7 Jul" },
+    { "icon": "broadcast", "label": "Live + recordings" },
+    { "icon": "users", "label": "24 of 30 seats" },
+    { "icon": "star-filled", "label": "4.9", "accent": true }
+  ],
+  "price": "₦120,000",
+  "installments": "or 3× ₦42,000 · cohort of 30",
+  "seatsFilled": 24,
+  "seatsTotal": 30,
+  "weeks": [
+    { "week": "1", "title": "HTML, CSS & layout", "meta": "Live Mon & Wed 6pm · project: landing page", "tag": "Recording after", "active": true },
+    { "week": "2", "title": "JavaScript fundamentals", "meta": "Live Mon & Wed 6pm · quiz", "tag": "", "active": false },
+    { "week": "3", "title": "React & components", "meta": "Live Mon & Wed 6pm · group project", "tag": "", "active": false }
+  ],
+  "curriculum": [
+    {
+      "module": "Module 1",
+      "title": "Web foundations",
+      "topics": ["Semantic HTML", "Flexbox & Grid", "Responsive design", "Landing page project"]
+    },
+    {
+      "module": "Module 2",
+      "title": "JavaScript core",
+      "topics": ["Variables & types", "DOM APIs", "Async & fetch", "Mini quiz"]
+    },
+    {
+      "module": "Module 3",
+      "title": "React & full-stack",
+      "topics": ["Components & props", "Hooks & state", "Routing", "API integration"]
+    }
+  ],
+  "mentors": [
+    { "mentorKey": "tunde", "initials": "TO", "name": "Tunde Olawale", "role": "Lead mentor · JavaScript", "tint": "#fdecd7", "ink": "#b9630a" },
+    { "mentorKey": "adaeze", "initials": "AN", "name": "Adaeze Nkemdi", "role": "React & live sessions", "tint": "#dbe9fb", "ink": "#054ea0" },
+    { "mentorKey": "bisi", "initials": "BA", "name": "Bisi Adeyemi", "role": "UI & design systems", "tint": "#e8ecf8", "ink": "#273089" }
+  ],
+  "projects": [
+    { "title": "Personal landing page", "meta": "Week 1 · HTML/CSS", "tag": "Portfolio ready" },
+    { "title": "Task tracker app", "meta": "Week 3 · React", "tag": "Group project" },
+    { "title": "Full-stack capstone", "meta": "Week 8 · Node + React", "tag": "Certificate" }
+  ],
+  "perks": [
+    { "icon": "broadcast", "label": "Live mentor sessions" },
+    { "icon": "player-play", "label": "Recordings to keep" },
+    { "icon": "briefcase", "label": "Real projects + reviews" },
+    { "icon": "certificate", "label": "Certificate + job help" }
+  ]
+}

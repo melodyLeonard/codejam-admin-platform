@@ -1,0 +1,9 @@
+{
+  "defaultQuery": "react",
+  "sortLabel": "Sort: Relevance",
+  "filters": {
+    "types": ["Series", "Bootcamp", "Live / upcoming"],
+    "levels": ["Beginner", "Intermediate", "Advanced"],
+    "prices": ["Free", "Paid"]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "items": [
+    { "id": "tunde", "name": "Tunde Olawale", "initials": "TO", "role": "Web Dev", "rating": "4.9", "students": "1,284 students", "tint": "#fdecd7", "ink": "#b9630a" },
+    { "id": "ada", "name": "Ada Nwosu", "initials": "AN", "role": "Python & Data", "rating": "4.8", "students": "2,010 students", "tint": "#dbe9fb", "ink": "#054ea0" },
+    { "id": "bisi", "name": "Bisi Adeyemi", "initials": "BA", "role": "Design", "rating": "5.0", "students": "540 students", "tint": "#e8ecf8", "ink": "#273089" },
+    { "id": "emeka", "name": "Emeka Udo", "initials": "EU", "role": "Flutter", "rating": "4.7", "students": "870 students", "tint": "#d0e8d0", "ink": "#27500a" }
+  ]
+}

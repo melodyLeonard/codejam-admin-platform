@@ -1,0 +1,41 @@
+{
+  "upcoming": [
+    {
+      "day": "WED",
+      "date": "02",
+      "title": "CSS layout · Bootcamp Wk1",
+      "time": "6:00pm WAT · React Bootcamp",
+      "tag": "214 registered",
+      "cta": "Start",
+      "ctaVariant": "accent"
+    },
+    {
+      "day": "FRI",
+      "date": "04",
+      "title": "JS interview Q&A",
+      "time": "5:00pm WAT · Open to all",
+      "tag": "88 registered",
+      "cta": "Edit",
+      "ctaVariant": "ghost"
+    }
+  ],
+  "past": [
+    {
+      "title": "React Hooks deep-dive",
+      "meta": "1 Jul · 58:40 · 214 attended",
+      "status": "Recording ready",
+      "statusBg": "var(--o-50)",
+      "statusFg": "var(--o-700)",
+      "cta": "Edit & release",
+      "editorId": "react-hooks-deep-dive"
+    },
+    {
+      "title": "Intro to components",
+      "meta": "24 Jun · 46:12 · 190 attended",
+      "status": "Released",
+      "statusBg": "var(--green-100)",
+      "statusFg": "var(--green-700)",
+      "cta": "View"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "emeka",
+  "name": "Emeka Udo",
+  "firstName": "Emeka",
+  "initials": "EU",
+  "role": "Mobile Engineer · Enugu · teaches Flutter",
+  "rating": "4.7",
+  "reviews": "156",
+  "students": "870",
+  "series": "5",
+  "hours": "72h",
+  "bio": "Mobile engineer shipping Flutter apps across Africa. Hands-on, build-first teaching.",
+  "tint": "#d0e8d0",
+  "ink": "#27500a",
+  "hourlyRate": "₦8,000",
+  "bookDays": ["Mon", "Wed", "Fri"],
+  "bookSlots": ["4pm", "5pm", "6pm"],
+  "courseIds": ["flutter"]
+}

@@ -1,0 +1,19 @@
+{
+  "initials": "CO",
+  "name": "Chidi Okeke",
+  "email": "chidi@email.com",
+  "path": "/account",
+  "headlineKey": "shell.account.learnerSince",
+  "memberSince": "Mar 2026",
+  "goal": "Become a full-stack developer",
+  "stats": [
+    { "value": "5", "labelKey": "shell.account.stats.courses" },
+    { "value": "18h", "labelKey": "shell.account.stats.watched" },
+    { "value": "3", "labelKey": "shell.account.stats.dayStreak" }
+  ],
+  "shortcuts": [
+    { "labelKey": "shell.nav.dashboard", "path": "/dashboard" },
+    { "labelKey": "shell.liveHub.title", "path": "/live" },
+    { "labelKey": "shell.nav.bootcamp", "path": "/bootcamp" }
+  ]
+}

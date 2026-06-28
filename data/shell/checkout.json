@@ -1,0 +1,26 @@
+{
+  "payMethods": [
+    { "id": "card", "label": "Card", "icon": "credit-card" },
+    { "id": "transfer", "label": "Transfer", "icon": "building-bank" },
+    { "id": "ussd", "label": "USSD", "icon": "device-mobile" }
+  ],
+  "cardFields": {
+    "number": "4242 4242 4242 4242",
+    "expiry": "08 / 27",
+    "cvv": "•••"
+  },
+  "transferFields": {
+    "bank": "CodeJam Payments Ltd",
+    "account": "0123456789",
+    "reference": "CJ-CHIDI-4821"
+  },
+  "ussdFields": {
+    "provider": "GTBank",
+    "code": "*737*000*15000#"
+  },
+  "coupon": {
+    "code": "LEARN10",
+    "discountPercent": 10
+  },
+  "vatRate": 0.075
+}

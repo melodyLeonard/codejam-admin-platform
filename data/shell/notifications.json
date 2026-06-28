@@ -1,0 +1,30 @@
+{
+  "items": [
+    {
+      "id": "live-reminder",
+      "title": "React Hooks live starts in 15 min",
+      "meta": "just now",
+      "action": "Join →",
+      "actionPath": "/live/room",
+      "icon": "broadcast",
+      "tone": "accent",
+      "unread": true
+    },
+    {
+      "id": "recording",
+      "title": "New recording: CSS layout (Wk1)",
+      "meta": "2h ago",
+      "icon": "player-play",
+      "tone": "success",
+      "unread": true
+    },
+    {
+      "id": "message",
+      "title": "Tunde replied to your question",
+      "meta": "5h ago",
+      "icon": "message-2",
+      "tone": "learning",
+      "unread": true
+    }
+  ]
+}

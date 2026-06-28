@@ -1,0 +1,21 @@
+{
+  "title": "React Hooks deep-dive",
+  "mentor": "Adaeze Nkemdi",
+  "viewers": 214,
+  "pinnedMessage": "Code repo is in the resources tab",
+  "chat": [
+    { "id": "1", "who": "Chidi", "color": "var(--green-600)", "text": "can you re-share the slide?" },
+    { "id": "2", "who": "Ngozi", "color": "var(--brand-learning)", "text": "useEffect cleanup makes sense now" },
+    { "id": "3", "who": "Ifeoma", "color": "var(--green-600)", "text": "what about useRef vs useState?" }
+  ],
+  "qa": [
+    { "id": "q1", "who": "Tunde", "color": "var(--brand-learning)", "text": "Will slides be shared after class?" },
+    { "id": "q2", "who": "Bisi", "color": "var(--green-600)", "text": "Is useMemo still needed in React 19?" }
+  ],
+  "people": [
+    { "id": "p1", "name": "Adaeze Nkemdi", "role": "Mentor", "initials": "AN", "tint": "#dbe9fb", "ink": "#054ea0" },
+    { "id": "p2", "name": "Chidi Okafor", "role": "Learner", "initials": "CO", "tint": "#fdecd7", "ink": "#b9630a" },
+    { "id": "p3", "name": "Ngozi Ama", "role": "Learner", "initials": "NA", "tint": "#dbe9fb", "ink": "#054ea0" },
+    { "id": "p4", "name": "Ifeoma Eze", "role": "Learner", "initials": "IE", "tint": "#d0e8d0", "ink": "#27500a" }
+  ]
+}

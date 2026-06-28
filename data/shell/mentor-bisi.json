@@ -1,0 +1,19 @@
+{
+  "id": "bisi",
+  "name": "Bisi Adeyemi",
+  "firstName": "Bisi",
+  "initials": "BA",
+  "role": "Product Designer · Lagos · teaches Design",
+  "rating": "5.0",
+  "reviews": "88",
+  "students": "540",
+  "series": "4",
+  "hours": "48h",
+  "bio": "Product designer who believes anyone can design with the right system. Clarity over decoration.",
+  "tint": "#e8ecf8",
+  "ink": "#273089",
+  "hourlyRate": "₦8,000",
+  "bookDays": ["Mon", "Wed", "Fri"],
+  "bookSlots": ["4pm", "5pm", "6pm"],
+  "courseIds": ["ui"]
+}
