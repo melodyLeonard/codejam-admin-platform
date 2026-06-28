@@ -1,0 +1,90 @@
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.kpiCard {
+  border: 1px solid var(--ink-150);
+  border-radius: 14px;
+  padding: 16px;
+  background: #fff;
+}
+
+.kpiCard[data-tone='green'] {
+  background: var(--green-50);
+  color: var(--green-800);
+}
+
+.kpiCard[data-tone='blue'] {
+  background: var(--b-50);
+  color: var(--b-700);
+}
+
+.kpiLabel {
+  font-size: 13px;
+  opacity: 0.75;
+}
+
+.kpiValue {
+  font-family: var(--font-display);
+  font-weight: var(--weight-bold);
+  font-size: 25px;
+  margin-top: 3px;
+}
+
+.kpiSub {
+  font-size: 12px;
+  opacity: 0.75;
+  margin-top: 2px;
+}
+
+.payoutPanel {
+  border: 1px solid var(--ink-150);
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+  margin-bottom: 18px;
+}
+
+.payoutHeader {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--ink-100);
+  display: flex;
+  align-items: center;
+}
+
+.panelTitle {
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+  font-size: 15px;
+  margin: 0;
+}
+
+.payoutBtn {
+  margin-left: auto;
+  padding: 8px 15px;
+  background: var(--green-600);
+  color: #fff;
+  border: none;
+  border-radius: 9px;
+  font-family: var(--font-text);
+  font-weight: var(--weight-semibold);
+  font-size: 13px;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.emptyState {
+  padding: 18px;
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-500);
+}
+
+@media (max-width: 820px) {
+  .kpiGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
