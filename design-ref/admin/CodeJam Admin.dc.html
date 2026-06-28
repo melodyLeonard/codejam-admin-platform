@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="_ds/handimann-design-system-a490103e-3196-4c36-8044-5c4a3880805f/tokens/fonts.css">
+<link rel="stylesheet" href="_ds/handimann-design-system-a490103e-3196-4c36-8044-5c4a3880805f/tokens/colors.css">
+<link rel="stylesheet" href="_ds/handimann-design-system-a490103e-3196-4c36-8044-5c4a3880805f/tokens/typography.css">
+<link rel="stylesheet" href="_ds/handimann-design-system-a490103e-3196-4c36-8044-5c4a3880805f/tokens/spacing.css">
+<link rel="stylesheet" href="_ds/handimann-design-system-a490103e-3196-4c36-8044-5c4a3880805f/styles.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.24.0/dist/tabler-icons.min.css">
+<script src="_ds/handimann-design-system-a490103e-3196-4c36-8044-5c4a3880805f/_ds_bundle.js"></script>
+<style>
+  :root{
+    --o-700:#b9630a; --o-600:#e07d12; --o-500:#f2890f; --o-400:#f88e20; --o-100:#fdecd7; --o-50:#fef6ec;
+    --b-700:#054ea0; --b-600:#0661c6; --b-500:#1a72d8; --b-100:#dbe9fb; --b-50:#eef4fc;
+    --sb:#171410; --sb-hover:#241f18; --sb-line:#2e2820;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{font-family:var(--font-text);color:var(--ink-900);background:var(--ink-50);-webkit-font-smoothing:antialiased}
+  ::-webkit-scrollbar{width:10px;height:10px}
+  ::-webkit-scrollbar-thumb{background:var(--ink-200);border-radius:6px;border:2px solid transparent;background-clip:padding-box}
+  .cj-h{font-family:var(--font-sans)}
+  .cj-btn{transition:transform .12s var(--ease-standard),filter .12s,background .12s}
+  .cj-btn:active{transform:scale(.97)}
+  .cj-row{transition:background .12s}
+  .cj-row:hover{background:var(--o-50)!important}
+  .cj-nav{background:transparent;color:rgba(255,255,255,.66);transition:background .12s,color .12s}
+  .cj-nav:active{transform:scale(.98)}
+  .cj-nav:hover{background:var(--sb-hover);color:#fff}
+  .nav-on,.nav-on:hover{background:var(--o-500)!important;color:#fff!important}
+  .cj-cell{width:26px;height:26px;border-radius:7px;border:1.5px solid var(--ink-200);background:transparent;color:var(--ink-300);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:background .1s}
+  .cj-cell:active{transform:scale(.94)}
+  .cell-on{background:var(--green-600)!important;border-color:var(--green-600)!important;color:#fff!important}
+  .cell-locked{background:var(--ink-200)!important;border-color:transparent!important;color:var(--ink-500)!important;cursor:not-allowed}
+  .cj-card{transition:transform .16s,box-shadow .16s,border-color .16s}
+  .cj-cardh:hover{transform:translateY(-2px);box-shadow:var(--shadow-md);border-color:var(--ink-300)!important}
+  @media(max-width:820px){ .cj-hidem{display:none!important} .cj-stack{flex-direction:column!important} .cj-grid4,.cj-grid3,.cj-grid2{grid-template-columns:1fr 1fr!important} }
+</style>
+</helmet>
+
+<!-- ===================== LOGIN ===================== -->
+<sc-if value="{{ isLogin }}" hint-placeholder-val="{{ true }}">
+<div data-screen-label="Admin login" style="min-height:100vh;display:flex">
+  <div class="cj-hidem" style="flex:1;background:var(--sb);color:#fff;padding:48px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden">
+    <div style="position:absolute;right:-60px;top:60px;width:240px;height:240px;background:var(--o-500);opacity:.16;border-radius:30px;transform:rotate(18deg)"></div>
+    <div style="position:absolute;right:120px;bottom:-40px;width:160px;height:160px;background:var(--b-600);opacity:.24;border-radius:50%"></div>
+    <div style="position:relative;display:flex;align-items:center;gap:11px">
+      <span style="width:34px;height:34px;border-radius:10px;background:var(--o-500);display:flex;align-items:center;justify-content:center"><i class="ti ti-code" style="font-size:20px"></i></span>
+      <span class="cj-h" style="font-weight:700;font-size:22px;letter-spacing:-.02em">CodeJam</span>
+      <span style="font-size:11px;letter-spacing:.12em;font-weight:600;background:var(--o-500);color:#fff;padding:3px 8px;border-radius:6px;margin-left:2px">ADMIN</span>
+    </div>
+    <div style="position:relative">
+      <h1 class="cj-h" style="font-size:38px;letter-spacing:-.03em;line-height:1.05;margin:0 0 12px;max-width:420px">The control room for the whole platform</h1>
+      <p style="font-size:15px;color:rgba(255,255,255,.6);max-width:380px;line-height:1.6;margin:0">Manage every academy, user, role and naira moving through CodeJam — from one multitenant console.</p>
+    </div>
+    <div style="position:relative;font-size:13px;color:rgba(255,255,255,.4)">Restricted access · all activity is audit-logged</div>
+  </div>
+  <div style="flex:1;display:flex;align-items:center;justify-content:center;padding:30px">
+    <div style="width:380px;max-width:100%">
+      <div style="display:flex;align-items:center;gap:9px;margin-bottom:26px"><span style="width:30px;height:30px;border-radius:9px;background:var(--o-500);display:flex;align-items:center;justify-content:center;color:#fff"><i class="ti ti-code" style="font-size:18px"></i></span><span class="cj-h" style="font-weight:700;font-size:19px">CodeJam Admin</span></div>
+      <h2 class="cj-h" style="font-size:25px;letter-spacing:-.02em;margin:0 0 4px">Sign in</h2>
+      <p style="font-size:14px;color:var(--ink-500);margin:0 0 22px">Use your CodeJam staff account.</p>
+      <div style="display:flex;flex-direction:column;gap:13px">
+        <div><div style="font-size:13px;color:var(--ink-500);margin-bottom:5px">Work email</div><div style="padding:13px;border:1.5px solid var(--ink-900);border-radius:11px;font:500 14px var(--font-text);color:var(--ink-400)">amara@codejam.io</div></div>
+        <div><div style="font-size:13px;color:var(--ink-500);margin-bottom:5px">Password</div><div style="padding:13px;border:1.5px solid var(--ink-200);border-radius:11px;font:500 14px var(--font-text);color:var(--ink-400)">••••••••••</div></div>
+        <div style="display:flex;align-items:center;gap:9px;font-size:13px;color:var(--ink-600)"><span style="width:34px;height:20px;border-radius:11px;background:var(--o-500);position:relative;flex:none"><span style="position:absolute;top:2px;right:2px;width:16px;height:16px;border-radius:50%;background:#fff"></span></span>Remember this device for 30 days</div>
+        <button class="cj-btn" onClick="{{ signIn }}" style="height:50px;background:var(--o-500);color:#fff;border:none;border-radius:12px;font:700 15px var(--font-text);cursor:pointer;margin-top:4px;display:inline-flex;align-items:center;justify-content:center;gap:8px" style-hover="background:var(--o-600)">Continue with SSO <i class="ti ti-arrow-right"></i></button>
+        <div style="font-size:12px;color:var(--ink-400);text-align:center;margin-top:4px"><i class="ti ti-shield-lock" style="font-size:13px"></i> Protected by 2-factor authentication</div>
+      </div>
+    </div>
+  </div>
+</div>
+</sc-if>
+
+<!-- ===================== CONSOLE ===================== -->
+<sc-if value="{{ isConsole }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;min-height:100vh">
+  <!-- SIDEBAR -->
+  <aside class="cj-hidem" style="width:230px;flex:none;background:var(--sb);color:rgba(255,255,255,.66);display:flex;flex-direction:column;position:sticky;top:0;height:100vh">
+    <div style="padding:18px 16px 14px;display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--sb-line)">
+      <span style="width:30px;height:30px;border-radius:9px;background:var(--o-500);display:flex;align-items:center;justify-content:center;color:#fff;flex:none"><i class="ti ti-code" style="font-size:18px"></i></span>
+      <span class="cj-h" style="color:#fff;font-weight:700;font-size:17px">CodeJam</span>
+      <span style="font-size:10px;letter-spacing:.1em;font-weight:600;background:var(--o-500);color:#fff;padding:2px 6px;border-radius:5px">ADMIN</span>
+    </div>
+    <div style="padding:12px 12px 6px;font-size:11px;letter-spacing:.1em;color:rgba(255,255,255,.32);font-weight:600">PLATFORM</div>
+    <nav style="display:flex;flex-direction:column;gap:2px;padding:0 10px">
+      <sc-for list="{{ navMainItems }}" as="n" hint-placeholder-count="6">
+        <button class="cj-nav nav-{{ n.k }}" onClick="{{ n.go }}" style="display:flex;align-items:center;gap:11px;border:none;border-radius:9px;padding:10px 11px;font:600 14px var(--font-text);cursor:pointer;text-align:left;width:100%"><i class="ti ti-{{ n.icon }}" style="font-size:18px;width:18px"></i>{{ n.label }}<sc-if value="{{ n.hasBadge }}" hint-placeholder-val="{{ false }}"><span style="margin-left:auto;background:var(--rust-600);color:#fff;font-size:11px;font-weight:600;padding:1px 7px;border-radius:999px">{{ n.badge }}</span></sc-if></button>
+      </sc-for>
+    </nav>
+    <div style="padding:14px 12px 6px;font-size:11px;letter-spacing:.1em;color:rgba(255,255,255,.32);font-weight:600">ACCESS CONTROL</div>
+    <nav style="display:flex;flex-direction:column;gap:2px;padding:0 10px">
+      <sc-for list="{{ navAccessItems }}" as="n" hint-placeholder-count="3">
+        <button class="cj-nav nav-{{ n.k }}" onClick="{{ n.go }}" style="display:flex;align-items:center;gap:11px;border:none;border-radius:9px;padding:10px 11px;font:600 14px var(--font-text);cursor:pointer;text-align:left;width:100%"><i class="ti ti-{{ n.icon }}" style="font-size:18px;width:18px"></i>{{ n.label }}</button>
+      </sc-for>
+    </nav>
+    <div style="margin-top:auto;padding:14px;border-top:1px solid var(--sb-line);display:flex;align-items:center;gap:10px">
+      <span style="width:34px;height:34px;border-radius:50%;background:var(--o-500);color:#fff;display:flex;align-items:center;justify-content:center;font:700 13px var(--font-sans);flex:none">AO</span>
+      <div style="min-width:0;flex:1"><div style="color:#fff;font:600 13px var(--font-text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Amara Obi</div><div style="font-size:11px;color:var(--o-400)">Super Admin</div></div>
+      <button class="cj-btn" onClick="{{ signOut }}" style="background:none;border:none;color:rgba(255,255,255,.5);cursor:pointer;padding:4px"><i class="ti ti-logout" style="font-size:17px"></i></button>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <div style="flex:1;min-width:0;display:flex;flex-direction:column">
+    <!-- topbar -->
+    <header style="position:sticky;top:0;z-index:30;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--ink-150);display:flex;align-items:center;gap:16px;padding:12px 24px">
+      <div style="position:relative">
+        <button class="cj-btn" onClick="{{ toggleTenant }}" style="display:inline-flex;align-items:center;gap:9px;padding:8px 13px;border:1.5px solid var(--ink-200);border-radius:10px;background:#fff;cursor:pointer;font:600 14px var(--font-text)"><i class="ti ti-building-community" style="font-size:17px;color:var(--ink-500)"></i>{{ tenantFilter }}<i class="ti ti-chevron-down" style="font-size:14px;color:var(--ink-400)"></i></button>
+        <sc-if value="{{ tenantMenuOpen }}" hint-placeholder-val="{{ false }}">
+          <div style="position:absolute;left:0;top:46px;z-index:50;width:240px;background:#fff;border:1px solid var(--ink-150);border-radius:12px;box-shadow:var(--shadow-md);overflow:hidden;padding:5px">
+            <sc-for list="{{ tenantOptions }}" as="t" hint-placeholder-count="5">
+              <button class="cj-btn cj-row" onClick="{{ t.set }}" style="display:flex;align-items:center;gap:10px;width:100%;padding:9px 10px;background:{{ t.bg }};border:none;border-radius:8px;cursor:pointer;font:500 14px var(--font-text);color:var(--ink-900);text-align:left"><span style="width:22px;height:22px;border-radius:6px;background:{{ t.tint }};color:{{ t.ink }};display:flex;align-items:center;justify-content:center;font:700 10px var(--font-sans);flex:none">{{ t.init }}</span>{{ t.label }}<i class="ti ti-check" style="margin-left:auto;color:var(--green-600);font-size:15px;opacity:{{ t.tick }}"></i></button>
+            </sc-for>
+          </div>
+        </sc-if>
+      </div>
+      <div class="cj-hidem" style="display:flex;align-items:center;gap:8px;background:var(--ink-100);border:1px solid var(--ink-150);border-radius:10px;padding:9px 13px;width:320px"><i class="ti ti-search" style="color:var(--ink-400);font-size:16px;flex:none"></i><span style="flex:1;min-width:0;color:var(--ink-400);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Search tenants, users, courses…</span><span style="flex:none;font-size:11px;color:var(--ink-400);border:1px solid var(--ink-200);border-radius:5px;padding:1px 5px">⌘K</span></div>
+      <div style="margin-left:auto;display:flex;align-items:center;gap:10px">
+        <span style="display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--green-700);background:var(--green-50);border:1px solid var(--green-100);padding:6px 11px;border-radius:999px"><span style="width:7px;height:7px;border-radius:50%;background:var(--green-600)"></span>All systems operational</span>
+        <button class="cj-btn" style="width:38px;height:38px;border-radius:10px;background:var(--ink-100);border:1px solid var(--ink-150);cursor:pointer;position:relative"><i class="ti ti-bell" style="font-size:18px"></i><span style="position:absolute;top:8px;right:9px;width:7px;height:7px;border-radius:50%;background:var(--rust-600);border:1.5px solid #fff"></span></button>
+      </div>
+    </header>
+
+    <main style="flex:1;min-width:0">
+
+      <!-- ===== OVERVIEW ===== -->
+      <sc-if value="{{ isOverview }}" hint-placeholder-val="{{ true }}">
+      <div data-screen-label="Platform overview" style="padding:24px 28px 48px">
+        <div style="display:flex;align-items:flex-end;margin-bottom:20px"><div><h1 class="cj-h" style="font-size:26px;letter-spacing:-.02em;margin:0">Platform overview</h1><div style="font-size:14px;color:var(--ink-500);margin-top:2px">{{ scopeLabel }}</div></div><span style="margin-left:auto;display:flex;gap:8px"><span class="cj-hidem" style="font-size:13px;color:var(--ink-500);border:1.5px solid var(--ink-200);border-radius:9px;padding:8px 13px;display:inline-flex;align-items:center;gap:6px">Last 30 days <i class="ti ti-chevron-down"></i></span><button class="cj-btn" style="font:600 13px var(--font-text);background:var(--ink-900);color:#fff;border:none;border-radius:9px;padding:8px 15px;cursor:pointer;display:inline-flex;align-items:center;gap:7px"><i class="ti ti-download"></i> Export</button></span></div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:16px" class="cj-grid4">
+          <sc-for list="{{ kpis }}" as="k" hint-placeholder-count="4">
+            <div style="border:1px solid var(--ink-150);border-radius:14px;padding:16px;background:#fff"><div style="display:flex;align-items:center;gap:8px;color:var(--ink-500);font-size:13px"><i class="ti ti-{{ k.icon }}" style="font-size:16px;color:{{ k.iconColor }}"></i>{{ k.label }}</div><div class="cj-h" style="font-weight:700;font-size:27px;margin:6px 0 1px">{{ k.value }}</div><div style="font-size:12px;color:{{ k.deltaColor }}">{{ k.delta }}</div></div>
+          </sc-for>
+        </div>
+        <div style="display:flex;gap:16px;margin-bottom:16px" class="cj-stack">
+          <div style="flex:1.5;border:1px solid var(--ink-150);border-radius:16px;padding:18px;background:#fff">
+            <div style="display:flex;align-items:center;margin-bottom:16px"><span class="cj-h" style="font-size:16px;font-weight:600">Gross revenue across tenants</span><span style="margin-left:auto;font-size:13px;color:var(--ink-400)">₦ / week</span></div>
+            <div style="display:flex;align-items:flex-end;gap:8px;height:150px">
+              <sc-for list="{{ revBars }}" as="b" hint-placeholder-count="10"><div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;height:100%"><div style="background:var(--o-500);height:{{ b.o }};border-radius:3px 3px 0 0"></div><div style="background:var(--b-500);height:{{ b.b }}"></div></div></sc-for>
+            </div>
+            <div style="display:flex;gap:16px;margin-top:12px;font-size:12px;color:var(--ink-500)"><span style="display:inline-flex;align-items:center;gap:6px"><span style="width:10px;height:10px;border-radius:3px;background:var(--o-500)"></span>Course sales</span><span style="display:inline-flex;align-items:center;gap:6px"><span style="width:10px;height:10px;border-radius:3px;background:var(--b-500)"></span>Bootcamp enrolments</span></div>
+          </div>
+          <div style="flex:1;border:1px solid var(--ink-150);border-radius:16px;padding:18px;background:#fff">
+            <span class="cj-h" style="font-size:16px;font-weight:600">Top tenants by MRR</span>
+            <div style="display:flex;flex-direction:column;gap:13px;margin-top:14px">
+              <sc-for list="{{ topTenants }}" as="t" hint-placeholder-count="4">
+                <div><div style="display:flex;align-items:center;gap:9px;margin-bottom:5px"><span style="width:24px;height:24px;border-radius:7px;background:{{ t.tint }};color:{{ t.ink }};display:flex;align-items:center;justify-content:center;font:700 10px var(--font-sans);flex:none">{{ t.init }}</span><span style="font:500 14px var(--font-text)">{{ t.name }}</span><span class="cj-h" style="margin-left:auto;font-weight:700;font-size:14px">{{ t.mrr }}</span></div><div style="height:6px;background:var(--ink-100);border-radius:4px"><div style="height:6px;border-radius:4px;background:{{ t.bar }};width:{{ t.w }}"></div></div></div>
+              </sc-for>
+            </div>
+          </div>
+        </div>
+        <div style="border:1px solid var(--ink-150);border-radius:16px;padding:18px;background:#fff">
+          <span class="cj-h" style="font-size:16px;font-weight:600">Recent platform activity</span>
+          <div style="display:flex;flex-direction:column;margin-top:10px">
+            <sc-for list="{{ activity }}" as="a" hint-placeholder-count="5">
+              <div style="display:flex;align-items:center;gap:12px;padding:11px 0;border-top:1px solid var(--ink-100)"><span style="width:32px;height:32px;border-radius:9px;background:{{ a.tint }};color:{{ a.ink }};display:flex;align-items:center;justify-content:center;flex:none"><i class="ti ti-{{ a.icon }}" style="font-size:16px"></i></span><span style="font:500 14px var(--font-text)">{{ a.text }}</span><span style="margin-left:auto;font-size:12px;color:var(--ink-400);white-space:nowrap">{{ a.time }}</span></div>
+            </sc-for>
+          </div>
+        </div>
+      </div>
+      </sc-if>
+
+      <!-- ===== TENANTS ===== -->
+      <sc-if value="{{ isTenants }}" hint-placeholder-val="{{ false }}">
+      <div data-screen-label="Tenants" style="padding:24px 28px 48px">
+        <div style="display:flex;align-items:center;margin-bottom:6px"><h1 class="cj-h" style="font-size:26px;letter-spacing:-.02em;margin:0">Tenants</h1><button class="cj-btn" onClick="{{ openCreateTenant }}" style="margin-left:auto;display:inline-flex;align-items:center;gap:8px;padding:10px 16px;background:var(--o-500);color:#fff;border:none;border-radius:10px;font:700 14px var(--font-text);cursor:pointer" style-hover="background:var(--o-600)"><i class="ti ti-plus"></i> New tenant</button></div>
+        <p style="font-size:14px;color:var(--ink-500);margin:0 0 18px">Each academy runs in its own isolated workspace — data, billing and members never cross.</p>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px" class="cj-grid4">
+          <sc-for list="{{ tenantStats }}" as="s" hint-placeholder-count="4"><div style="border:1px solid var(--ink-150);border-radius:12px;padding:14px;background:#fff"><div style="font-size:13px;color:var(--ink-500)">{{ s.label }}</div><div class="cj-h" style="font-weight:700;font-size:23px">{{ s.value }}</div></div></sc-for>
+        </div>
+        <div style="border:1px solid var(--ink-150);border-radius:16px;overflow:hidden;background:#fff">
+          <div style="display:flex;padding:12px 18px;background:var(--ink-50);font-size:12px;color:var(--ink-500);font-weight:600;border-bottom:1px solid var(--ink-150)"><span style="flex:2.2">Tenant</span><span style="flex:1">Plan</span><span style="flex:1">Members</span><span style="flex:1">MRR</span><span style="flex:1">Status</span><span style="width:30px"></span></div>
+          <sc-for list="{{ tenants }}" as="t" hint-placeholder-count="6">
+            <button class="cj-btn cj-row" onClick="{{ t.open }}" style="display:flex;align-items:center;width:100%;padding:13px 18px;border:none;border-bottom:1px solid var(--ink-100);background:none;cursor:pointer;font-size:14px;text-align:left">
+              <span style="flex:2.2;display:flex;align-items:center;gap:11px"><span style="width:38px;height:38px;border-radius:10px;background:{{ t.tint }};color:{{ t.ink }};display:flex;align-items:center;justify-content:center;font:700 14px var(--font-sans);flex:none">{{ t.init }}</span><span><span style="font-weight:600;display:block">{{ t.name }}</span><span style="font-size:12px;color:var(--ink-400)">{{ t.domain }} · {{ t.region }}</span></span></span>
+              <span style="flex:1"><span style="padding:3px 10px;border-radius:999px;background:{{ t.planBg }};color:{{ t.planFg }};font:600 12px var(--font-text)">{{ t.plan }}</span></span>
+              <span style="flex:1;color:var(--ink-700)">{{ t.members }}</span>
+              <span style="flex:1;font-weight:600">{{ t.mrr }}</span>
+              <span style="flex:1;display:inline-flex;align-items:center;gap:6px;color:{{ t.statusColor }}"><span style="width:7px;height:7px;border-radius:50%;background:{{ t.statusColor }}"></span>{{ t.status }}</span>
+              <span style="width:30px;text-align:right;color:var(--ink-300)"><i class="ti ti-chevron-right"></i></span>
+            </button>
+          </sc-for>
+        </div>
+      </div>
+      </sc-if>
+
+      <!-- ===== TENANT DETAIL ===== -->
+      <sc-if value="{{ isTenantDetail }}" hint-placeholder-val="{{ false }}">
+      <div data-screen-label="Tenant detail" style="padding:24px 28px 48px">
+        <button class="cj-btn" onClick="{{ backToTenants }}" style="display:inline-flex;align-items:center;gap:6px;background:none;border:none;color:var(--ink-500);font:600 14px var(--font-text);cursor:pointer;margin-bottom:14px;padding:0"><i class="ti ti-arrow-left"></i> All tenants</button>
+        <div style="display:flex;align-items:center;gap:16px;margin-bottom:22px">
+          <span style="width:60px;height:60px;border-radius:14px;background:{{ curTenant.tint }};color:{{ curTenant.ink }};display:flex;align-items:center;justify-content:center;font:700 22px var(--font-sans);flex:none">{{ curTenant.init }}</span>
+          <div style="flex:1"><h1 class="cj-h" style="font-size:25px;letter-spacing:-.02em;margin:0">{{ curTenant.name }}</h1><div style="font-size:14px;color:var(--ink-500)">{{ curTenant.domain }} · {{ curTenant.region }} · since {{ curTenant.since }}</div></div>
+          <span style="display:inline-flex;align-items:center;gap:6px;color:{{ curTenant.statusColor }};font:600 14px var(--font-text)"><span style="width:8px;height:8px;border-radius:50%;background:{{ curTenant.statusColor }}"></span>{{ curTenant.status }}</span>
+          <button class="cj-btn" onClick="{{ suspendTenant }}" style="padding:9px 15px;border:1.5px solid var(--rust-600);color:var(--rust-600);border-radius:10px;background:none;font:600 13px var(--font-text);cursor:pointer">{{ suspendLabel }}</button>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px" class="cj-grid4">
+          <sc-for list="{{ curTenant.stats }}" as="s" hint-placeholder-count="4"><div style="border:1px solid var(--ink-150);border-radius:12px;padding:14px;background:#fff"><div style="font-size:13px;color:var(--ink-500)">{{ s.label }}</div><div class="cj-h" style="font-weight:700;font-size:22px">{{ s.value }}</div></div></sc-for>
+        </div>
+        <div style="display:flex;gap:16px" class="cj-stack">
+          <div style="flex:1.4;border:1px solid var(--ink-150);border-radius:16px;background:#fff;overflow:hidden">
+            <div style="padding:14px 18px;border-bottom:1px solid var(--ink-100);display:flex;align-items:center"><span class="cj-h" style="font-weight:600;font-size:15px">Members</span><button class="cj-btn" onClick="{{ goUsers }}" style="margin-left:auto;font:600 13px var(--font-text);color:var(--o-600);background:none;border:none;cursor:pointer">Manage all →</button></div>
+            <sc-for list="{{ curTenant.members }}" as="m" hint-placeholder-count="4">
+              <div style="display:flex;align-items:center;gap:11px;padding:11px 18px;border-bottom:1px solid var(--ink-50)"><span style="width:32px;height:32px;border-radius:50%;background:{{ m.tint }};color:{{ m.ink }};display:flex;align-items:center;justify-content:center;font:700 12px var(--font-sans);flex:none">{{ m.init }}</span><div style="flex:1"><div style="font:500 14px var(--font-text)">{{ m.name }}</div><div style="font-size:12px;color:var(--ink-400)">{{ m.email }}</div></div><span style="padding:3px 10px;border-radius:999px;background:{{ m.roleBg }};color:{{ m.roleFg }};font:600 12px var(--font-text)">{{ m.role }}</span></div>
+            </sc-for>
+          </div>
+          <div style="flex:1;display:flex;flex-direction:column;gap:16px">
+            <div style="border:1px solid var(--ink-150);border-radius:16px;padding:18px;background:#fff"><span class="cj-h" style="font-weight:600;font-size:15px">Plan & billing</span><div style="display:flex;align-items:center;justify-content:space-between;margin-top:12px"><span style="font-size:14px;color:var(--ink-600)">Current plan</span><span style="padding:3px 11px;border-radius:999px;background:{{ curTenant.planBg }};color:{{ curTenant.planFg }};font:600 13px var(--font-text)">{{ curTenant.plan }}</span></div><div style="display:flex;align-items:center;justify-content:space-between;margin-top:9px"><span style="font-size:14px;color:var(--ink-600)">Monthly recurring</span><span class="cj-h" style="font-weight:700;font-size:15px">{{ curTenant.mrr }}</span></div><div style="display:flex;align-items:center;justify-content:space-between;margin-top:9px"><span style="font-size:14px;color:var(--ink-600)">Platform fee</span><span style="font:500 14px var(--font-text)">15%</span></div><button class="cj-btn" style="width:100%;margin-top:14px;padding:10px;border:1.5px solid var(--ink-900);border-radius:10px;background:none;font:600 13px var(--font-text);cursor:pointer">Change plan</button></div>
+            <div style="border:1px solid var(--ink-150);border-radius:16px;padding:18px;background:#fff"><span class="cj-h" style="font-weight:600;font-size:15px">Data isolation</span><div style="display:flex;align-items:center;gap:9px;margin-top:11px;font-size:13px;color:var(--ink-700)"><i class="ti ti-shield-check" style="color:var(--green-600);font-size:18px"></i>Dedicated schema · region {{ curTenant.region }}</div><div style="display:flex;align-items:center;gap:9px;margin-top:8px;font-size:13px;color:var(--ink-700)"><i class="ti ti-lock" style="color:var(--green-600);font-size:18px"></i>SSO enforced for staff</div></div>
+          </div>
+        </div>
+      </div>
+      </sc-if>
+
+      <!-- ===== USERS ===== -->
+      <sc-if value="{{ isUsers }}" hint-placeholder-val="{{ false }}">
+      <div data-screen-label="Users" style="padding:24px 28px 48px">
+        <div style="display:flex;align-items:center;margin-bottom:6px"><h1 class="cj-h" style="font-size:26px;letter-spacing:-.02em;margin:0">Users</h1><button class="cj-btn" style="margin-left:auto;display:inline-flex;align-items:center;gap:8px;padding:10px 16px;background:var(--ink-900);color:#fff;border:none;border-radius:10px;font:600 14px var(--font-text);cursor:pointer"><i class="ti ti-user-plus"></i> Invite user</button></div>
+        <p style="font-size:14px;color:var(--ink-500);margin:0 0 18px">Every person across all tenants. {{ scopeLabel }}.</p>
+        <div style="display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap">
+          <sc-for list="{{ userRoleFilters }}" as="f" hint-placeholder-count="5"><button class="cj-btn" onClick="{{ f.set }}" style="padding:7px 14px;border:{{ f.border }};border-radius:999px;background:none;font:600 13px var(--font-text);cursor:pointer;color:{{ f.fg }}">{{ f.label }}</button></sc-for>
+        </div>
+        <div style="border:1px solid var(--ink-150);border-radius:16px;overflow:visible;background:#fff">
+          <div style="display:flex;padding:12px 18px;background:var(--ink-50);font-size:12px;color:var(--ink-500);font-weight:600;border-bottom:1px solid var(--ink-150)"><span style="flex:2">User</span><span style="flex:1.5 1 0">Tenant</span><span style="flex:1.2">Role</span><span style="flex:1">Status</span><span style="flex:1">Last active</span><span style="width:120px"></span></div>
+          <sc-for list="{{ users }}" as="u" hint-placeholder-count="7">
+            <div class="cj-row" style="display:flex;align-items:center;padding:12px 18px;border-bottom:1px solid var(--ink-100);font-size:14px">
+              <span style="flex:2;display:flex;align-items:center;gap:11px"><span style="width:34px;height:34px;border-radius:50%;background:{{ u.tint }};color:{{ u.ink }};display:flex;align-items:center;justify-content:center;font:700 12px var(--font-sans);flex:none">{{ u.init }}</span><span style="min-width:0"><span style="font-weight:600;display:block">{{ u.name }}</span><span style="font-size:12px;color:var(--ink-400)">{{ u.email }}</span></span></span>
+              <span style="flex:1.5 1 0;color:var(--ink-600)">{{ u.tenant }}</span>
+              <span style="flex:1.2"><span style="padding:3px 10px;border-radius:999px;background:{{ u.roleBg }};color:{{ u.roleFg }};font:600 12px var(--font-text)">{{ u.role }}</span></span>
+              <span style="flex:1;display:inline-flex;align-items:center;gap:6px;color:{{ u.statusColor }}"><span style="width:7px;height:7px;border-radius:50%;background:{{ u.statusColor }}"></span>{{ u.status }}</span>
+              <span style="flex:1;color:var(--ink-500)">{{ u.last }}</span>
+              <span style="width:120px;text-align:right"><button class="cj-btn" onClick="{{ u.assign }}" style="padding:7px 12px;border:1.5px solid var(--ink-900);border-radius:9px;background:none;font:600 12px var(--font-text);cursor:pointer"><i class="ti ti-shield-cog" style="font-size:13px"></i> Roles</button></span>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+      </sc-if>
+
+      <!-- ===== ROLES & PRIVILEGES ===== -->
+      <sc-if value="{{ isRoles }}" hint-placeholder-val="{{ false }}">
+      <div data-screen-label="Roles and privileges" style="padding:24px 28px 48px">
+        <div style="display:flex;align-items:center;margin-bottom:6px"><h1 class="cj-h" style="font-size:26px;letter-spacing:-.02em;margin:0">Roles & privileges</h1><button class="cj-btn" onClick="{{ openCreateRole }}" style="margin-left:auto;display:inline-flex;align-items:center;gap:8px;padding:10px 16px;background:var(--o-500);color:#fff;border:none;border-radius:10px;font:700 14px var(--font-text);cursor:pointer" style-hover="background:var(--o-600)"><i class="ti ti-plus"></i> New role</button></div>
+        <p style="font-size:14px;color:var(--ink-500);margin:0 0 18px">As Super Admin you define what each role can do. Toggle a cell to grant or revoke a privilege — changes apply immediately across the platform.</p>
+        <div style="border:1px solid var(--ink-150);border-radius:16px;overflow:auto;background:#fff">
+          <table style="border-collapse:collapse;width:100%;min-width:760px">
+            <thead>
+              <tr style="background:var(--ink-50)">
+                <th style="text-align:left;padding:14px 18px;font:600 13px var(--font-text);color:var(--ink-600);position:sticky;left:0;background:var(--ink-50);border-bottom:1px solid var(--ink-150)">Privilege</th>
+                <sc-for list="{{ roleCols }}" as="r" hint-placeholder-count="5">
+                  <th style="padding:14px 10px;border-bottom:1px solid var(--ink-150);min-width:104px"><div style="display:flex;flex-direction:column;align-items:center;gap:3px"><span style="width:9px;height:9px;border-radius:3px;background:{{ r.dot }}"></span><span class="cj-h" style="font-weight:600;font-size:13px;text-align:center">{{ r.label }}</span></div></th>
+                </sc-for>
+              </tr>
+            </thead>
+            <tbody>
+              <sc-for list="{{ permRows }}" as="row" hint-placeholder-count="8">
+                <tr>
+                  <td style="padding:0;position:sticky;left:0;background:#fff;border-bottom:1px solid var(--ink-100)">
+                    <sc-if value="{{ row.isGroup }}" hint-placeholder-val="{{ false }}"><div style="padding:11px 18px 5px;font:700 11px var(--font-text);letter-spacing:.08em;color:var(--ink-400);text-transform:uppercase">{{ row.label }}</div></sc-if>
+                    <sc-if value="{{ row.isPriv }}" hint-placeholder-val="{{ true }}"><div style="padding:11px 18px;font:500 14px var(--font-text)">{{ row.label }}</div></sc-if>
+                  </td>
+                  <sc-for list="{{ row.cells }}" as="c" hint-placeholder-count="5">
+                    <td style="text-align:center;border-bottom:1px solid var(--ink-100);background:{{ c.cellBg }}">
+                      <sc-if value="{{ c.show }}" hint-placeholder-val="{{ true }}">
+                        <button class="cj-cell cell-{{ c.cls }}" onClick="{{ c.toggle }}"><i class="ti ti-{{ c.icon }}" style="font-size:15px"></i></button>
+                      </sc-if>
+                    </td>
+                  </sc-for>
+                </tr>
+              </sc-for>
+            </tbody>
+          </table>
+        </div>
+        <div style="display:flex;align-items:center;gap:16px;margin-top:14px;font-size:12px;color:var(--ink-500);flex-wrap:wrap">
+          <span style="display:inline-flex;align-items:center;gap:6px"><span style="width:18px;height:18px;border-radius:5px;background:var(--green-600);color:#fff;display:inline-flex;align-items:center;justify-content:center"><i class="ti ti-check" style="font-size:11px"></i></span>Granted</span>
+          <span style="display:inline-flex;align-items:center;gap:6px"><span style="width:18px;height:18px;border-radius:5px;border:1.5px solid var(--ink-200)"></span>Not granted</span>
+          <span style="display:inline-flex;align-items:center;gap:6px"><span style="width:18px;height:18px;border-radius:5px;background:var(--ink-200);color:var(--ink-500);display:inline-flex;align-items:center;justify-content:center"><i class="ti ti-lock" style="font-size:11px"></i></span>Locked — Super Admin always has full access</span>
+        </div>
+      </div>
+      </sc-if>
+
+      <!-- ===== MODERATION ===== -->
+      <sc-if value="{{ isModeration }}" hint-placeholder-val="{{ false }}">
+      <div data-screen-label="Moderation" style="padding:24px 28px 48px">
+        <h1 class="cj-h" style="font-size:26px;letter-spacing:-.02em;margin:0 0 6px">Moderation queue</h1>
+        <p style="font-size:14px;color:var(--ink-500);margin:0 0 18px">Content and accounts flagged across all tenants for review.</p>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <sc-for list="{{ flags }}" as="f" hint-placeholder-count="4">
+            <div style="display:flex;align-items:center;gap:15px;padding:15px;border:1px solid var(--ink-150);border-left:4px solid {{ f.accent }};border-radius:13px;background:#fff">
+              <span style="width:42px;height:42px;border-radius:10px;background:{{ f.tint }};color:{{ f.ink }};display:flex;align-items:center;justify-content:center;flex:none"><i class="ti ti-{{ f.icon }}" style="font-size:20px"></i></span>
+              <div style="flex:1;min-width:0"><div style="font:600 15px var(--font-text)">{{ f.title }}</div><div style="font-size:13px;color:var(--ink-500)">{{ f.meta }}</div></div>
+              <span style="padding:4px 11px;border-radius:999px;background:{{ f.sevBg }};color:{{ f.sevFg }};font:600 12px var(--font-text)">{{ f.severity }}</span>
+              <button class="cj-btn" onClick="{{ f.dismiss }}" style="padding:8px 14px;border:1.5px solid var(--ink-200);border-radius:9px;background:none;font:600 13px var(--font-text);cursor:pointer">Dismiss</button>
+              <button class="cj-btn" onClick="{{ f.act }}" style="padding:8px 14px;border:none;border-radius:9px;background:var(--rust-600);color:#fff;font:600 13px var(--font-text);cursor:pointer">{{ f.action }}</button>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+      </sc-if>
+
+      <!-- ===== FINANCE ===== -->
+      <sc-if value="{{ isFinance }}" hint-placeholder-val="{{ false }}">
+      <div data-screen-label="Finance" style="padding:24px 28px 48px">
+        <h1 class="cj-h" style="font-size:26px;letter-spacing:-.02em;margin:0 0 6px">Finance</h1>
+        <p style="font-size:14px;color:var(--ink-500);margin:0 0 18px">Platform revenue, fees and payouts. {{ scopeLabel }}.</p>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px" class="cj-grid4">
+          <sc-for list="{{ financeKpis }}" as="k" hint-placeholder-count="4"><div style="border:1px solid var(--ink-150);border-radius:14px;padding:16px;background:{{ k.bg }};color:{{ k.color }}"><div style="font-size:13px;opacity:.7">{{ k.label }}</div><div class="cj-h" style="font-weight:700;font-size:25px;margin-top:3px">{{ k.value }}</div><div style="font-size:12px;opacity:.7">{{ k.sub }}</div></div></sc-for>
+        </div>
+        <div style="border:1px solid var(--ink-150);border-radius:16px;overflow:hidden;background:#fff">
+          <div style="padding:14px 18px;border-bottom:1px solid var(--ink-100);display:flex;align-items:center"><span class="cj-h" style="font-weight:600;font-size:15px">Pending payouts</span><button class="cj-btn" onClick="{{ runPayouts }}" style="margin-left:auto;padding:8px 15px;background:var(--green-600);color:#fff;border:none;border-radius:9px;font:600 13px var(--font-text);cursor:pointer">{{ payoutBtn }}</button></div>
+          <div style="display:flex;padding:11px 18px;background:var(--ink-50);font-size:12px;color:var(--ink-500);font-weight:600;border-bottom:1px solid var(--ink-100)"><span style="flex:2">Recipient</span><span style="flex:1.5">Tenant</span><span style="flex:1">Method</span><span style="flex:1;text-align:right">Amount</span></div>
+          <sc-for list="{{ payouts }}" as="p" hint-placeholder-count="4">
+            <div style="display:flex;align-items:center;padding:12px 18px;border-bottom:1px solid var(--ink-50);font-size:14px"><span style="flex:2;display:flex;align-items:center;gap:10px"><span style="width:30px;height:30px;border-radius:50%;background:{{ p.tint }};color:{{ p.ink }};display:flex;align-items:center;justify-content:center;font:700 11px var(--font-sans);flex:none">{{ p.init }}</span>{{ p.name }}</span><span style="flex:1.5;color:var(--ink-500)">{{ p.tenant }}</span><span style="flex:1;color:var(--ink-600)">{{ p.method }}</span><span style="flex:1;text-align:right;font-weight:600">{{ p.amount }}</span></div>
+          </sc-for>
+        </div>
+      </div>
+      </sc-if>
+
+      <!-- ===== DISPUTES ===== -->
+      <sc-if value="{{ isDisputes }}" hint-placeholder-val="{{ false }}">
+      <div data-screen-label="Disputes" style="padding:24px 28px 48px">
+        <h1 class="cj-h" style="font-size:26px;letter-spacing:-.02em;margin:0 0 6px">Disputes & support</h1>
+        <p style="font-size:14px;color:var(--ink-500);margin:0 0 18px">Refund requests and escalations from learners and mentors.</p>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <sc-for list="{{ disputes }}" as="d" hint-placeholder-count="3">
+            <div style="padding:16px;border:1px solid var(--ink-150);border-radius:14px;background:#fff">
+              <div style="display:flex;align-items:center;gap:11px;margin-bottom:9px"><span style="font:700 13px var(--font-sans);color:var(--ink-400)">{{ d.id }}</span><span style="padding:3px 10px;border-radius:999px;background:{{ d.stBg }};color:{{ d.stFg }};font:600 12px var(--font-text)">{{ d.state }}</span><span style="margin-left:auto;font-size:12px;color:var(--ink-400)">{{ d.time }}</span></div>
+              <div style="font:600 15px var(--font-text);margin-bottom:3px">{{ d.title }}</div>
+              <div style="font-size:13px;color:var(--ink-500);margin-bottom:12px">{{ d.meta }}</div>
+              <div style="display:flex;gap:9px"><button class="cj-btn" onClick="{{ d.refund }}" style="padding:8px 14px;background:var(--ink-900);color:#fff;border:none;border-radius:9px;font:600 13px var(--font-text);cursor:pointer">{{ d.primary }}</button><button class="cj-btn" onClick="{{ d.dismiss }}" style="padding:8px 14px;border:1.5px solid var(--ink-200);border-radius:9px;background:none;font:600 13px var(--font-text);cursor:pointer">Reject</button></div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+      </sc-if>
+
+      <!-- ===== AUDIT ===== -->
+      <sc-if value="{{ isAudit }}" hint-placeholder-val="{{ false }}">
+      <div data-screen-label="Audit log" style="padding:24px 28px 48px">
+        <h1 class="cj-h" style="font-size:26px;letter-spacing:-.02em;margin:0 0 6px">Audit log</h1>
+        <p style="font-size:14px;color:var(--ink-500);margin:0 0 18px">An immutable record of every privileged action. Exportable for compliance.</p>
+        <div style="border:1px solid var(--ink-150);border-radius:16px;overflow:hidden;background:#fff">
+          <sc-for list="{{ auditLog }}" as="a" hint-placeholder-count="6">
+            <div style="display:flex;align-items:center;gap:13px;padding:13px 18px;border-bottom:1px solid var(--ink-50)">
+              <span style="width:32px;height:32px;border-radius:9px;background:{{ a.tint }};color:{{ a.ink }};display:flex;align-items:center;justify-content:center;flex:none"><i class="ti ti-{{ a.icon }}" style="font-size:16px"></i></span>
+              <div style="flex:1;min-width:0"><div style="font:500 14px var(--font-text)"><b style="font-weight:600">{{ a.actor }}</b> {{ a.action }}</div><div style="font-size:12px;color:var(--ink-400)">{{ a.scope }}</div></div>
+              <span style="font-size:12px;color:var(--ink-400);font-family:var(--font-sans);white-space:nowrap">{{ a.time }}</span>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+      </sc-if>
+
+      <!-- ===== SETTINGS ===== -->
+      <sc-if value="{{ isSettings }}" hint-placeholder-val="{{ false }}">
+      <div data-screen-label="Platform settings" style="padding:24px 28px 48px;max-width:720px">
+        <h1 class="cj-h" style="font-size:26px;letter-spacing:-.02em;margin:0 0 18px">Platform settings</h1>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <sc-for list="{{ settingsToggles }}" as="s" hint-placeholder-count="5">
+            <div style="display:flex;align-items:center;gap:14px;padding:15px 17px;border:1px solid var(--ink-150);border-radius:13px;background:#fff"><span style="width:38px;height:38px;border-radius:10px;background:var(--ink-50);color:var(--ink-700);display:flex;align-items:center;justify-content:center;flex:none"><i class="ti ti-{{ s.icon }}" style="font-size:19px"></i></span><div style="flex:1"><div style="font:600 15px var(--font-text)">{{ s.title }}</div><div style="font-size:13px;color:var(--ink-500)">{{ s.desc }}</div></div><button class="cj-btn" onClick="{{ s.toggle }}" style="width:44px;height:25px;border-radius:14px;background:{{ s.bg }};border:none;position:relative;cursor:pointer;flex:none"><span style="position:absolute;top:2.5px;{{ s.pos }}:2.5px;width:20px;height:20px;border-radius:50%;background:#fff;transition:all .15s"></span></button></div>
+          </sc-for>
+        </div>
+      </div>
+      </sc-if>
+
+    </main>
+  </div>
+</div>
+</sc-if>
+
+<!-- ===================== ASSIGN ROLE MODAL ===================== -->
+<sc-if value="{{ modalAssign }}" hint-placeholder-val="{{ false }}">
+<div onClick="{{ closeModal }}" style="position:fixed;inset:0;z-index:80;background:rgba(23,20,16,.55);display:flex;align-items:center;justify-content:center;padding:20px">
+  <div onClick="{{ stopProp }}" style="width:520px;max-width:100%;background:#fff;border-radius:18px;box-shadow:var(--shadow-lg);overflow:hidden">
+    <div style="padding:20px 22px;border-bottom:1px solid var(--ink-100);display:flex;align-items:center;gap:12px">
+      <span style="width:44px;height:44px;border-radius:50%;background:{{ assignUser.tint }};color:{{ assignUser.ink }};display:flex;align-items:center;justify-content:center;font:700 16px var(--font-sans);flex:none">{{ assignUser.init }}</span>
+      <div style="flex:1"><h2 class="cj-h" style="font-size:18px;letter-spacing:-.02em;margin:0">{{ assignUser.name }}</h2><div style="font-size:13px;color:var(--ink-500)">{{ assignUser.email }} · {{ assignUser.tenant }}</div></div>
+    </div>
+    <div style="padding:20px 22px;max-height:54vh;overflow:auto">
+      <div style="font:600 13px var(--font-text);color:var(--ink-500);margin-bottom:9px">ASSIGN ROLE</div>
+      <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:20px">
+        <sc-for list="{{ assignRoleOptions }}" as="r" hint-placeholder-count="5">
+          <button class="cj-btn" onClick="{{ r.set }}" style="display:flex;align-items:center;gap:12px;padding:12px 14px;border:{{ r.border }};border-radius:12px;background:{{ r.bg }};cursor:pointer;text-align:left;width:100%">
+            <span style="width:30px;height:30px;border-radius:8px;background:{{ r.tint }};color:{{ r.ink }};display:flex;align-items:center;justify-content:center;flex:none"><i class="ti ti-{{ r.icon }}" style="font-size:16px"></i></span>
+            <div style="flex:1"><div style="font:600 14px var(--font-text)">{{ r.label }}</div><div style="font-size:12px;color:var(--ink-500)">{{ r.desc }}</div></div>
+            <i class="ti ti-circle-check-filled" style="color:var(--o-600);font-size:20px;opacity:{{ r.tick }}"></i>
+          </button>
+        </sc-for>
+      </div>
+      <div style="font:600 13px var(--font-text);color:var(--ink-500);margin-bottom:9px">PRIVILEGES FOR {{ assignRoleUpper }}</div>
+      <div style="display:flex;flex-wrap:wrap;gap:7px">
+        <sc-for list="{{ assignPrivChips }}" as="p" hint-placeholder-count="6">
+          <span style="display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border-radius:999px;background:{{ p.bg }};color:{{ p.fg }};font:500 12px var(--font-text)"><i class="ti ti-{{ p.icon }}" style="font-size:13px"></i>{{ p.label }}</span>
+        </sc-for>
+      </div>
+      <div style="margin-top:14px;font-size:12px;color:var(--ink-400);display:flex;align-items:center;gap:7px"><i class="ti ti-info-circle" style="font-size:14px"></i>Fine-tune what each role can do in Roles & privileges.</div>
+    </div>
+    <div style="padding:16px 22px;border-top:1px solid var(--ink-100);display:flex;gap:10px"><button class="cj-btn" onClick="{{ closeModal }}" style="flex:1;height:46px;border:1.5px solid var(--ink-200);border-radius:11px;background:none;font:600 14px var(--font-text);cursor:pointer;color:var(--ink-700)">Cancel</button><button class="cj-btn" onClick="{{ saveAssign }}" style="flex:1.4;height:46px;border:none;border-radius:11px;background:var(--o-500);color:#fff;font:700 14px var(--font-text);cursor:pointer" style-hover="background:var(--o-600)">Save role assignment</button></div>
+  </div>
+</div>
+</sc-if>
+
+<!-- ===================== CREATE ROLE / TENANT MODAL ===================== -->
+<sc-if value="{{ modalCreate }}" hint-placeholder-val="{{ false }}">
+<div onClick="{{ closeModal }}" style="position:fixed;inset:0;z-index:80;background:rgba(23,20,16,.55);display:flex;align-items:center;justify-content:center;padding:20px">
+  <div onClick="{{ stopProp }}" style="width:460px;max-width:100%;background:#fff;border-radius:18px;box-shadow:var(--shadow-lg);padding:24px">
+    <div style="display:flex;align-items:center;gap:11px;margin-bottom:16px"><span style="width:44px;height:44px;border-radius:11px;background:var(--o-50);color:var(--o-700);display:flex;align-items:center;justify-content:center;flex:none"><i class="ti ti-{{ createIcon }}" style="font-size:22px"></i></span><h2 class="cj-h" style="font-size:20px;letter-spacing:-.02em;margin:0">{{ createTitle }}</h2></div>
+    <div style="display:flex;flex-direction:column;gap:13px">
+      <div><div style="font-size:13px;color:var(--ink-500);margin-bottom:5px">{{ createField1 }}</div><div style="padding:12px;border:1.5px solid var(--ink-900);border-radius:11px;font:500 14px var(--font-text);color:var(--ink-400)">{{ createPh1 }}</div></div>
+      <div><div style="font-size:13px;color:var(--ink-500);margin-bottom:5px">{{ createField2 }}</div><div style="padding:12px;border:1.5px solid var(--ink-200);border-radius:11px;font:500 14px var(--font-text);color:var(--ink-400);display:flex;justify-content:space-between">{{ createPh2 }} <i class="ti ti-chevron-down" style="color:var(--ink-400)"></i></div></div>
+      <div style="padding:13px;background:var(--b-50);border-radius:11px;font-size:13px;color:var(--b-700)"><i class="ti ti-info-circle"></i> {{ createNote }}</div>
+    </div>
+    <div style="display:flex;gap:10px;margin-top:18px"><button class="cj-btn" onClick="{{ closeModal }}" style="flex:1;height:46px;border:1.5px solid var(--ink-200);border-radius:11px;background:none;font:600 14px var(--font-text);cursor:pointer;color:var(--ink-700)">Cancel</button><button class="cj-btn" onClick="{{ saveCreate }}" style="flex:1.4;height:46px;border:none;border-radius:11px;background:var(--o-500);color:#fff;font:700 14px var(--font-text);cursor:pointer" style-hover="background:var(--o-600)">{{ createCta }}</button></div>
+  </div>
+</div>
+</sc-if>
+
+<!-- toast -->
+<sc-if value="{{ toast }}" hint-placeholder-val="{{ false }}">
+  <div style="position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:90;background:var(--ink-900);color:#fff;padding:14px 22px;border-radius:13px;box-shadow:var(--shadow-lg);display:flex;align-items:center;gap:10px;font:600 14px var(--font-text)"><i class="ti ti-circle-check" style="color:var(--green-200);font-size:19px"></i>{{ toast }}</div>
+</sc-if>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:860}}">
+class Component extends DCLogic {
+  state = {
+    route: 'login', nav: 'overview', tenantFilter: 'All tenants', tenantMenuOpen: false,
+    curTenantId: 'lagosacad', userFilter: 'All roles',
+    modal: null, assignUserId: 'u1', assignRole: 'Instructor',
+    createKind: null, toast: '',
+    rolePerms: null, // built on first render
+    settings: { signups:true, payouts:true, maintenance:false, twofa:true, aiCaptions:true },
+    suspended: {},
+  };
+
+  ROLES = [
+    { key:'SuperAdmin', label:'Super Admin', icon:'crown', tint:'var(--o-50)', ink:'var(--o-700)', dot:'var(--o-500)', desc:'Full, unrestricted access to everything', locked:true },
+    { key:'PlatformAdmin', label:'Platform Admin', icon:'shield-cog', tint:'var(--b-50)', ink:'var(--b-700)', dot:'var(--b-600)', desc:'Manage tenants, users and content' },
+    { key:'TenantOwner', label:'Tenant Owner', icon:'building', tint:'var(--green-50)', ink:'var(--green-700)', dot:'var(--green-600)', desc:'Owns and runs a single academy' },
+    { key:'Instructor', label:'Instructor', icon:'school', tint:'#ede7fb', ink:'#5b3fb0', dot:'#6d4fd0', desc:'Creates and teaches courses' },
+    { key:'Finance', label:'Finance', icon:'cash', tint:'#fdf0d4', ink:'#8a6a10', dot:'#c88a10', desc:'Payouts, refunds and reporting' },
+    { key:'Support', label:'Support', icon:'headset', tint:'var(--ink-100)', ink:'var(--ink-700)', dot:'var(--ink-500)', desc:'Handle disputes and help requests' },
+  ];
+
+  PRIV_GROUPS = [
+    { group:'Tenants', items:[ ['tenant.view','View tenants'], ['tenant.create','Create & configure'], ['tenant.suspend','Suspend / delete'] ] },
+    { group:'Users & access', items:[ ['user.view','View users'], ['user.invite','Invite users'], ['role.assign','Assign roles & privileges'] ] },
+    { group:'Content', items:[ ['content.view','View content'], ['content.moderate','Moderate & remove'] ] },
+    { group:'Finance', items:[ ['fin.view','View finance'], ['fin.payout','Run payouts'], ['fin.refund','Issue refunds'] ] },
+    { group:'Platform', items:[ ['audit.view','View audit log'], ['settings.manage','Manage settings'] ] },
+  ];
+
+  defaultPerms() {
+    // role -> { privKey: bool }
+    const grant = {
+      SuperAdmin: 'ALL',
+      PlatformAdmin: ['tenant.view','tenant.create','tenant.suspend','user.view','user.invite','role.assign','content.view','content.moderate','fin.view','audit.view','settings.manage'],
+      TenantOwner: ['tenant.view','user.view','user.invite','role.assign','content.view','content.moderate','fin.view'],
+      Instructor: ['content.view','content.moderate'],
+      Finance: ['fin.view','fin.payout','fin.refund','audit.view'],
+      Support: ['user.view','content.view','audit.view'],
+    };
+    const all = this.PRIV_GROUPS.flatMap(g => g.items.map(i => i[0]));
+    const perms = {};
+    this.ROLES.forEach(r => {
+      perms[r.key] = {};
+      const g = grant[r.key];
+      all.forEach(p => { perms[r.key][p] = g === 'ALL' ? true : g.includes(p); });
+    });
+    return perms;
+  }
+
+  TENANTS = {
+    lagosacad: { id:'lagosacad', name:'Lagos Code Academy', init:'LC', tint:'var(--o-100)', ink:'var(--o-700)', domain:'lagos.codejam.io', region:'NG-Lagos', since:'Jan 2024', plan:'Scale', members:'1,284', mrr:'₦840k', status:'Active' },
+    naijadev: { id:'naijadev', name:'NaijaDev Bootcamps', init:'ND', tint:'var(--b-100)', ink:'var(--b-700)', domain:'naijadev.codejam.io', region:'NG-Abuja', since:'Mar 2024', plan:'Growth', members:'612', mrr:'₦410k', status:'Active' },
+    phtech: { id:'phtech', name:'PH Tech Hub', init:'PH', tint:'var(--green-100)', ink:'var(--green-700)', domain:'phtech.codejam.io', region:'NG-PortHarcourt', since:'Jun 2024', plan:'Growth', members:'388', mrr:'₦260k', status:'Active' },
+    kanocoders: { id:'kanocoders', name:'Kano Coders', init:'KC', tint:'#ede7fb', ink:'#5b3fb0', domain:'kano.codejam.io', region:'NG-Kano', since:'Sep 2024', plan:'Starter', members:'142', mrr:'₦80k', status:'Trial' },
+    ghana: { id:'ghana', name:'Accra Skills Lab', init:'AS', tint:'#fdf0d4', ink:'#8a6a10', domain:'accra.codejam.io', region:'GH-Accra', since:'Nov 2024', plan:'Starter', members:'96', mrr:'₦54k', status:'Active' },
+    edostack: { id:'edostack', name:'Edo Stack School', init:'ES', tint:'var(--ink-100)', ink:'var(--ink-700)', domain:'edo.codejam.io', region:'NG-Benin', since:'Dec 2024', plan:'Starter', members:'58', mrr:'₦0', status:'Suspended' },
+  };
+
+  USERS = [
+    { id:'u1', name:'Amara Obi', email:'amara@codejam.io', tenantId:null, tenant:'CodeJam (Platform)', role:'SuperAdmin', init:'AO', tint:'var(--o-50)', ink:'var(--o-700)', status:'Active', last:'now' },
+    { id:'u2', name:'Tunde Olawale', email:'tunde@lagos.codejam.io', tenantId:'lagosacad', tenant:'Lagos Code Academy', role:'Instructor', init:'TO', tint:'#ede7fb', ink:'#5b3fb0', status:'Active', last:'2h ago' },
+    { id:'u3', name:'Ngozi Okafor', email:'ngozi@lagos.codejam.io', tenantId:'lagosacad', tenant:'Lagos Code Academy', role:'TenantOwner', init:'NO', tint:'var(--green-50)', ink:'var(--green-700)', status:'Active', last:'1h ago' },
+    { id:'u4', name:'Bello Sani', email:'bello@naijadev.codejam.io', tenantId:'naijadev', tenant:'NaijaDev Bootcamps', role:'PlatformAdmin', init:'BS', tint:'var(--b-50)', ink:'var(--b-700)', status:'Active', last:'5h ago' },
+    { id:'u5', name:'Chioma Eze', email:'chioma@phtech.codejam.io', tenantId:'phtech', tenant:'PH Tech Hub', role:'Finance', init:'CE', tint:'#fdf0d4', ink:'#8a6a10', status:'Active', last:'yesterday' },
+    { id:'u6', name:'Yusuf Audu', email:'yusuf@kano.codejam.io', tenantId:'kanocoders', tenant:'Kano Coders', role:'Support', init:'YA', tint:'var(--ink-100)', ink:'var(--ink-700)', status:'Invited', last:'—' },
+    { id:'u7', name:'Ada Nwosu', email:'ada@lagos.codejam.io', tenantId:'lagosacad', tenant:'Lagos Code Academy', role:'Instructor', init:'AN', tint:'#ede7fb', ink:'#5b3fb0', status:'Suspended', last:'8d ago' },
+  ];
+
+  go(nav) { this.setState({ nav, route:'console', tenantMenuOpen:false, modal:null }); if (typeof window!=='undefined') window.scrollTo(0,0); }
+  flash(t){ this.setState({ toast:t }); clearTimeout(this._t); this._t=setTimeout(()=>this.setState({toast:''}),2600); }
+  stopProp(){ }
+
+  roleMeta(key){ return this.ROLES.find(r=>r.key===key) || this.ROLES[0]; }
+
+  renderVals() {
+    const S = this.state;
+    const perms = S.rolePerms || this.defaultPerms();
+    const scoped = S.tenantFilter === 'All tenants';
+    const scopeLabel = scoped ? 'Across all 6 tenants' : ('Scoped to ' + S.tenantFilter);
+
+    // ----- nav -----
+    const navActiveKey = S.nav==='tenantdetail' ? 'tenants' : S.nav;
+    const mkNav = (key,label,icon,badge) => ({ key, label, icon, hasBadge:!!badge, badge,
+      k: navActiveKey===key ? 'on' : 'off', go:()=>this.go(key) });
+    const navMainItems = [
+      mkNav('overview','Overview','layout-dashboard'), mkNav('tenants','Tenants','building-community'),
+      mkNav('users','Users','users'), mkNav('moderation','Moderation','flag','4'),
+      mkNav('finance','Finance','cash'), mkNav('disputes','Disputes','gavel','3') ];
+    const navAccessItems = [
+      mkNav('roles','Roles & privileges','shield-lock'), mkNav('audit','Audit log','history'),
+      mkNav('settings','Settings','settings') ];
+
+    // ----- tenant switcher -----
+    const tenantOptions = [{ key:'All tenants', label:'All tenants', init:'∗', tint:'var(--ink-200)', ink:'var(--ink-700)' }]
+      .concat(Object.values(this.TENANTS).map(t=>({ key:t.name, label:t.name, init:t.init, tint:t.tint, ink:t.ink })))
+      .map(o=>({ ...o, set:()=>this.setState({tenantFilter:o.key, tenantMenuOpen:false}), bg:S.tenantFilter===o.key?'var(--o-50)':'transparent', tick:S.tenantFilter===o.key?'1':'0' }));
+
+    // ----- overview -----
+    const kpis = [
+      { label:'Tenants', value:'6', delta:'+2 this quarter', deltaColor:'var(--green-600)', icon:'building-community', iconColor:'var(--o-500)' },
+      { label:'Total users', value:'2,580', delta:'+318 / 30d', deltaColor:'var(--green-600)', icon:'users', iconColor:'var(--b-600)' },
+      { label:'Gross revenue', value:'₦1.64M', delta:'+12% / 30d', deltaColor:'var(--green-600)', icon:'cash', iconColor:'var(--green-600)' },
+      { label:'Platform fees', value:'₦246k', delta:'15% take rate', deltaColor:'var(--ink-400)', icon:'percentage', iconColor:'var(--o-600)' },
+    ];
+    const revPairs = [[60,20],[50,30],[72,18],[44,26],[80,22],[58,34],[90,30],[70,40],[64,28],[86,38]];
+    const revBars = revPairs.map(([o,b])=>({ o:o+'%', b:b+'%' }));
+    const topTenants = [
+      { name:'Lagos Code Academy', init:'LC', tint:'var(--o-100)', ink:'var(--o-700)', mrr:'₦840k', w:'100%', bar:'var(--o-500)' },
+      { name:'NaijaDev Bootcamps', init:'ND', tint:'var(--b-100)', ink:'var(--b-700)', mrr:'₦410k', w:'49%', bar:'var(--b-500)' },
+      { name:'PH Tech Hub', init:'PH', tint:'var(--green-100)', ink:'var(--green-700)', mrr:'₦260k', w:'31%', bar:'var(--green-600)' },
+      { name:'Kano Coders', init:'KC', tint:'#ede7fb', ink:'#5b3fb0', mrr:'₦80k', w:'10%', bar:'#6d4fd0' },
+    ];
+    const activity = [
+      { icon:'building-plus', tint:'var(--o-50)', ink:'var(--o-700)', text:'New tenant “Accra Skills Lab” provisioned', time:'2h ago' },
+      { icon:'shield-cog', tint:'var(--b-50)', ink:'var(--b-700)', text:'Bello Sani granted Platform Admin on NaijaDev', time:'4h ago' },
+      { icon:'cash', tint:'var(--green-50)', ink:'var(--green-700)', text:'Payout run completed · ₦1.2M to 38 mentors', time:'yesterday' },
+      { icon:'flag', tint:'var(--rust-50)', ink:'var(--rust-600)', text:'Course “Crypto Riches” flagged on Kano Coders', time:'yesterday' },
+      { icon:'ban', tint:'var(--ink-100)', ink:'var(--ink-700)', text:'Tenant “Edo Stack School” suspended for non-payment', time:'2d ago' },
+    ];
+
+    // ----- tenants -----
+    const planStyle = p => p==='Scale' ? ['var(--o-50)','var(--o-700)'] : p==='Growth' ? ['var(--b-50)','var(--b-700)'] : ['var(--ink-100)','var(--ink-600)'];
+    const statusColor = s => s==='Active' ? 'var(--green-600)' : s==='Trial' ? 'var(--b-600)' : 'var(--rust-600)';
+    const tenantList = Object.values(this.TENANTS).map(t=>{
+      const sus = S.suspended[t.id]; const status = sus ? 'Suspended' : t.status;
+      const [pb,pf]=planStyle(t.plan);
+      return { ...t, status, planBg:pb, planFg:pf, statusColor:statusColor(status), open:()=>this.openTenant(t.id) };
+    });
+    const tenantStats = [
+      { label:'Active tenants', value:'5' }, { label:'Total members', value:'2,580' },
+      { label:'Combined MRR', value:'₦1.64M' }, { label:'Trials', value:'1' },
+    ];
+
+    // ----- tenant detail -----
+    const ct = this.TENANTS[S.curTenantId]; const ctSus = S.suspended[ct.id];
+    const ctStatus = ctSus ? 'Suspended' : ct.status; const [ctpb,ctpf]=planStyle(ct.plan);
+    const ctMembers = this.USERS.filter(u=>u.tenantId===ct.id).slice(0,4).map(u=>({ ...u, roleBg:this.roleMeta(u.role).tint, roleFg:this.roleMeta(u.role).ink, role:this.roleMeta(u.role).label }));
+    const curTenant = { ...ct, status:ctStatus, statusColor:statusColor(ctStatus), planBg:ctpb, planFg:ctpf,
+      members: ctMembers.length?ctMembers:[{init:'—',tint:'var(--ink-100)',ink:'var(--ink-500)',name:'No members yet',email:'',role:'',roleBg:'var(--ink-100)',roleFg:'var(--ink-500)'}],
+      stats:[ {label:'Members',value:ct.members}, {label:'Courses',value:'42'}, {label:'MRR',value:ct.mrr}, {label:'Completion',value:'68%'} ] };
+
+    // ----- users -----
+    const roleFilterDefs = ['All roles','SuperAdmin','PlatformAdmin','TenantOwner','Instructor','Finance','Support'];
+    const userRoleFilters = roleFilterDefs.map(k=>({ label: k==='All roles'?'All roles':this.roleMeta(k).label,
+      set:()=>this.setState({userFilter:k}), border:S.userFilter===k?'2px solid var(--ink-900)':'1.5px solid var(--ink-200)', fg:S.userFilter===k?'var(--ink-900)':'var(--ink-500)' }));
+    const users = this.USERS
+      .filter(u=> S.userFilter==='All roles' || u.role===S.userFilter)
+      .filter(u=> scoped || u.tenant===S.tenantFilter)
+      .map(u=>{ const rm=this.roleMeta(u.role); return { ...u, role:rm.label, roleBg:rm.tint, roleFg:rm.ink,
+        statusColor: u.status==='Active'?'var(--green-600)':u.status==='Invited'?'var(--b-600)':'var(--rust-600)',
+        assign:()=>this.openAssign(u.id) }; });
+
+    // ----- roles matrix -----
+    const roleCols = this.ROLES.map(r=>({ label:r.label, dot:r.dot }));
+    const permRows = [];
+    this.PRIV_GROUPS.forEach(g=>{
+      permRows.push({ isGroup:true, isPriv:false, label:g.group, cells:this.ROLES.map(()=>({ show:false })) });
+      g.items.forEach(([pk,plabel])=>{
+        permRows.push({ isGroup:false, isPriv:true, label:plabel, cells: this.ROLES.map(r=>{
+          const locked = r.locked; const on = perms[r.key][pk];
+          return { show:true,
+            cellBg: r.locked ? 'var(--ink-50)' : 'transparent',
+            cls: locked ? 'locked' : on ? 'on' : 'off',
+            icon: locked ? 'lock' : on ? 'check' : 'minus',
+            toggle: locked ? (()=>this.flash('Super Admin always has full access')) : (()=>this.togglePerm(r.key, pk)) };
+        }) });
+      });
+    });
+
+    // ----- moderation -----
+    const flags = [
+      { icon:'alert-triangle', tint:'var(--rust-50)', ink:'var(--rust-600)', accent:'var(--rust-600)', title:'Course “Crypto Riches in 7 days”', meta:'Kano Coders · misleading claims · 3 reports', severity:'High', sevBg:'var(--rust-50)', sevFg:'var(--rust-600)', action:'Remove' },
+      { icon:'message-report', tint:'var(--o-50)', ink:'var(--o-700)', accent:'var(--o-500)', title:'Comment reported as harassment', meta:'Lagos Code Academy · “JS Mastery” lesson 4', severity:'Medium', sevBg:'var(--o-50)', sevFg:'var(--o-700)', action:'Hide' },
+      { icon:'user-x', tint:'var(--ink-100)', ink:'var(--ink-700)', accent:'var(--ink-400)', title:'Mentor account: suspicious payout pattern', meta:'NaijaDev Bootcamps · flagged by system', severity:'Review', sevBg:'var(--ink-100)', sevFg:'var(--ink-600)', action:'Freeze' },
+      { icon:'copyright', tint:'var(--b-50)', ink:'var(--b-700)', accent:'var(--b-500)', title:'Possible copyrighted video upload', meta:'PH Tech Hub · “UI Design Basics”', severity:'Medium', sevBg:'var(--o-50)', sevFg:'var(--o-700)', action:'Take down' },
+    ].map((f,i)=>({ ...f, dismiss:()=>this.flash('Flag dismissed'), act:()=>this.flash(f.action+' — action recorded') }));
+
+    // ----- finance -----
+    const financeKpis = [
+      { label:'Gross revenue (30d)', value:'₦1.64M', sub:'all tenants', bg:'var(--ink-900)', color:'#fff' },
+      { label:'Platform fees', value:'₦246k', sub:'15% take rate', bg:'#fff', color:'var(--ink-900)' },
+      { label:'Pending payouts', value:'₦612k', sub:'38 recipients', bg:'#fff', color:'var(--ink-900)' },
+      { label:'Refunds (30d)', value:'₦42k', sub:'1.2% of revenue', bg:'#fff', color:'var(--ink-900)' },
+    ];
+    const payouts = [
+      { name:'Tunde Olawale', init:'TO', tint:'#ede7fb', ink:'#5b3fb0', tenant:'Lagos Code Academy', method:'GTBank ****12', amount:'₦184,000' },
+      { name:'Ada Nwosu', init:'AN', tint:'var(--b-50)', ink:'var(--b-700)', tenant:'Lagos Code Academy', method:'Kuda ****88', amount:'₦142,500' },
+      { name:'Emeka Udo', init:'EU', tint:'var(--green-50)', ink:'var(--green-700)', tenant:'PH Tech Hub', method:'Opay ****03', amount:'₦96,200' },
+      { name:'Bisi Adeyemi', init:'BA', tint:'var(--o-50)', ink:'var(--o-700)', tenant:'NaijaDev Bootcamps', method:'Access ****51', amount:'₦71,000' },
+    ];
+
+    // ----- disputes -----
+    const disputes = [
+      { id:'#DSP-2041', state:'Open', stBg:'var(--rust-50)', stFg:'var(--rust-600)', time:'1h ago', title:'Refund: “Full-Stack Bootcamp” not as described', meta:'Chidi Okeke · Lagos Code Academy · ₦120,000', primary:'Approve refund' },
+      { id:'#DSP-2038', state:'Awaiting mentor', stBg:'var(--o-50)', stFg:'var(--o-700)', time:'6h ago', title:'Duplicate charge on enrolment', meta:'Ngozi Ama · NaijaDev · ₦15,000', primary:'Approve refund' },
+      { id:'#DSP-2033', state:'Escalated', stBg:'var(--b-50)', stFg:'var(--b-700)', time:'1d ago', title:'Mentor no-show for 1:1 session', meta:'Ifeoma Eze · PH Tech Hub · ₦8,000', primary:'Credit learner' },
+    ].map(d=>({ ...d, refund:()=>this.flash(d.primary+' — done'), dismiss:()=>this.flash('Dispute rejected') }));
+
+    // ----- audit -----
+    const auditLog = [
+      { actor:'Amara Obi', action:'granted Platform Admin to Bello Sani', scope:'NaijaDev Bootcamps · role.assign', icon:'shield-cog', tint:'var(--b-50)', ink:'var(--b-700)', time:'14:02' },
+      { actor:'Amara Obi', action:'suspended tenant Edo Stack School', scope:'Platform · tenant.suspend', icon:'ban', tint:'var(--rust-50)', ink:'var(--rust-600)', time:'11:40' },
+      { actor:'Chioma Eze', action:'ran payout batch ₦1.2M', scope:'PH Tech Hub · fin.payout', icon:'cash', tint:'var(--green-50)', ink:'var(--green-700)', time:'09:15' },
+      { actor:'System', action:'auto-flagged course “Crypto Riches”', scope:'Kano Coders · content.moderate', icon:'robot', tint:'var(--ink-100)', ink:'var(--ink-700)', time:'08:50' },
+      { actor:'Amara Obi', action:'created role “Finance”', scope:'Platform · role.create', icon:'plus', tint:'var(--o-50)', ink:'var(--o-700)', time:'Yesterday' },
+      { actor:'Ngozi Okafor', action:'invited 12 learners', scope:'Lagos Code Academy · user.invite', icon:'user-plus', tint:'var(--ink-100)', ink:'var(--ink-700)', time:'Yesterday' },
+    ];
+
+    // ----- settings -----
+    const stoggle = (key,icon,title,desc) => ({ icon, title, desc, toggle:()=>this.setState({settings:{...S.settings,[key]:!S.settings[key]}}),
+      bg: S.settings[key]?'var(--green-600)':'var(--ink-200)', pos: S.settings[key]?'right':'left' });
+    const settingsToggles = [
+      stoggle('signups','user-plus','Open tenant sign-ups','Allow new academies to self-register'),
+      stoggle('payouts','cash','Automatic weekly payouts','Run payouts every Friday without manual approval'),
+      stoggle('twofa','shield-lock','Enforce 2FA for all staff','Require two-factor on every admin & mentor account'),
+      stoggle('aiCaptions','badge-cc','AI captions by default','Auto-generate captions on every new recording'),
+      stoggle('maintenance','tool','Maintenance mode','Take the learner apps offline for all tenants'),
+    ];
+
+    // ----- assign modal -----
+    const au = this.USERS.find(u=>u.id===S.assignUserId) || this.USERS[0];
+    const assignRoleOptions = this.ROLES.map(r=>({ label:r.label, desc:r.desc, icon:r.icon, tint:r.tint, ink:r.ink,
+      set:()=>this.setState({assignRole:r.key}), border:S.assignRole===r.key?'2px solid var(--o-500)':'1.5px solid var(--ink-200)',
+      bg:S.assignRole===r.key?'var(--o-50)':'#fff', tick:S.assignRole===r.key?'1':'0' }));
+    const grantedKeys = Object.entries(perms[S.assignRole]||{}).filter(([k,v])=>v).map(([k])=>k);
+    const privLabel = {};
+    this.PRIV_GROUPS.forEach(g=>g.items.forEach(([k,l])=>privLabel[k]=l));
+    const privIcon = { 'tenant.view':'eye','tenant.create':'building-plus','tenant.suspend':'ban','user.view':'eye','user.invite':'user-plus','role.assign':'shield-cog','content.view':'eye','content.moderate':'flag','fin.view':'cash','fin.payout':'wallet','fin.refund':'arrow-back-up','audit.view':'history','settings.manage':'settings' };
+    const assignPrivChips = grantedKeys.length ? grantedKeys.map(k=>({ label:privLabel[k], icon:privIcon[k]||'check', bg:'var(--green-50)', fg:'var(--green-700)' }))
+      : [{ label:'No privileges', icon:'minus', bg:'var(--ink-100)', fg:'var(--ink-500)' }];
+
+    // ----- create modal -----
+    const isRoleCreate = S.createKind==='role';
+    return {
+      isLogin: S.route==='login', isConsole: S.route==='console',
+      signIn: ()=>this.go('overview'), signOut: ()=>this.setState({route:'login', nav:'overview'}),
+      navMainItems, navAccessItems,
+      tenantFilter:S.tenantFilter, tenantMenuOpen:S.tenantMenuOpen, toggleTenant:()=>this.setState({tenantMenuOpen:!S.tenantMenuOpen}), tenantOptions,
+      scopeLabel,
+
+      isOverview:S.nav==='overview', isTenants:S.nav==='tenants', isTenantDetail:S.nav==='tenantdetail',
+      isUsers:S.nav==='users', isRoles:S.nav==='roles', isModeration:S.nav==='moderation',
+      isFinance:S.nav==='finance', isDisputes:S.nav==='disputes', isAudit:S.nav==='audit', isSettings:S.nav==='settings',
+
+      kpis, revBars, topTenants, activity,
+      tenants:tenantList, tenantStats, openCreateTenant:()=>this.setState({modal:'create', createKind:'tenant'}),
+      curTenant, backToTenants:()=>this.go('tenants'), goUsers:()=>this.go('users'),
+      suspendTenant:()=>{ const s={...S.suspended,[ct.id]:!ctSus}; this.setState({suspended:s}); this.flash(ctSus?'Tenant reactivated':'Tenant suspended'); },
+      suspendLabel: ctSus ? 'Reactivate' : 'Suspend tenant',
+
+      userRoleFilters, users,
+      roleCols, permRows,
+
+      flags, financeKpis, payouts, runPayouts:()=>this.flash('Payout run started · ₦612k to 38 recipients'), payoutBtn:'Run payout batch',
+      disputes, auditLog, settingsToggles,
+
+      // assign modal
+      modalAssign:S.modal==='assign', assignUser:au,
+      assignRoleOptions, assignRoleUpper:this.roleMeta(S.assignRole).label.toUpperCase(), assignPrivChips,
+      saveAssign:()=>{ this.applyAssign(au.id, S.assignRole); this.setState({modal:null}); this.flash(au.name+' is now '+this.roleMeta(S.assignRole).label); },
+
+      // create modal
+      modalCreate:S.modal==='create',
+      createIcon: isRoleCreate?'shield-plus':'building-plus',
+      createTitle: isRoleCreate?'Create a role':'Create a tenant',
+      createField1: isRoleCreate?'Role name':'Academy name',
+      createPh1: isRoleCreate?'e.g. Content Reviewer':'e.g. Ibadan Dev School',
+      createField2: isRoleCreate?'Clone privileges from':'Plan',
+      createPh2: isRoleCreate?'Support':'Starter',
+      createNote: isRoleCreate?'You can fine-tune every privilege after creating the role.':'A new isolated workspace, schema and subdomain are provisioned automatically.',
+      createCta: isRoleCreate?'Create role':'Provision tenant',
+      openCreateRole:()=>this.setState({modal:'create', createKind:'role'}),
+      saveCreate:()=>{ this.setState({modal:null}); this.flash(isRoleCreate?'Role created':'Tenant provisioned ✓'); },
+
+      closeModal:()=>this.setState({modal:null}), stopProp:(e)=>{ if(e&&e.stopPropagation) e.stopPropagation(); },
+      toast:S.toast,
+    };
+  }
+
+  openTenant(id){ this.setState({ curTenantId:id, nav:'tenantdetail', route:'console', tenantMenuOpen:false }); if(typeof window!=='undefined') window.scrollTo(0,0); }
+  openAssign(id){ const u=this.USERS.find(x=>x.id===id); this.setState({ assignUserId:id, assignRole:u?u.role:'Instructor', modal:'assign' }); }
+  togglePerm(roleKey, privKey){
+    const perms = this.state.rolePerms || this.defaultPerms();
+    const next = { ...perms, [roleKey]: { ...perms[roleKey], [privKey]: !perms[roleKey][privKey] } };
+    this.setState({ rolePerms: next });
+  }
+  applyAssign(userId, roleKey){
+    const u = this.USERS.find(x=>x.id===userId); if(u) u.role = roleKey;
+    this.forceUpdate();
+  }
+  componentDidMount(){ if(!this.state.rolePerms) this.setState({ rolePerms: this.defaultPerms() }); }
+}
+</script>
+</body>
+</html>
