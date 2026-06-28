@@ -1,0 +1,88 @@
+.headerRow {
+  display: flex;
+  align-items: flex-end;
+  margin-bottom: 20px;
+}
+
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.kpiCard {
+  border: 1px solid var(--ink-150);
+  border-radius: 14px;
+  padding: 16px;
+  background: #fff;
+}
+
+.kpiLabel {
+  font-size: 13px;
+  color: var(--ink-500);
+}
+
+.kpiValue {
+  font-family: var(--font-display);
+  font-weight: var(--weight-bold);
+  font-size: 27px;
+  margin: 6px 0 1px;
+}
+
+.kpiSub {
+  font-size: 12px;
+  color: var(--ink-500);
+}
+
+.activityPanel {
+  border: 1px solid var(--ink-150);
+  border-radius: 16px;
+  padding: 18px;
+  background: #fff;
+}
+
+.panelTitle {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: var(--weight-semibold);
+  margin: 0 0 10px;
+}
+
+.activityList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.activityRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 0;
+  border-top: 1px solid var(--ink-100);
+}
+
+.activityText {
+  font-weight: var(--weight-medium);
+  font-size: 14px;
+}
+
+.activityTime {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--ink-400);
+  white-space: nowrap;
+}
+
+.emptyState {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-500);
+}
+
+@media (max-width: 820px) {
+  .kpiGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
