@@ -1,0 +1,18 @@
+{
+  "extends": "./tsconfig.base.json",
+  "include": [
+    "apps/*/src",
+    "apps/*/vite.config.ts",
+    "packages/*/src",
+    "packages/data/src",
+    "data/**/*.json",
+    "codegen.ts",
+    "eslint.config.js",
+    "vitest.config.ts",
+    "test/**/*.ts"
+  ],
+  "compilerOptions": {
+    "noEmit": true,
+    "allowJs": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/data" },
+    { "path": "./packages/fp" },
+    { "path": "./packages/icons" },
+    { "path": "./packages/tokens" },
+    { "path": "./packages/ui" },
+    { "path": "./packages/i18n" },
+    { "path": "./packages/observability" },
+    { "path": "./packages/graphql" },
+    { "path": "./apps/admin" }
+  ]
+}
