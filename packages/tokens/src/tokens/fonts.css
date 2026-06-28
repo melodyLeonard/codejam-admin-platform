@@ -1,0 +1,39 @@
+@font-face {
+  font-family: "Styrene A";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/StyreneA-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Styrene A";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../assets/fonts/StyreneA-Medium.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Styrene A";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../assets/fonts/StyreneA-Medium.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Styrene A";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/fonts/StyreneA-Bold.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Styrene B";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/StyreneB-Regular.otf") format("opentype");
+}

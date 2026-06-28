@@ -1,0 +1,21 @@
+:root {
+  --font-sans: "Styrene A", "Hanken Grotesk", system-ui, sans-serif;
+  --font-text: "Styrene B", "Styrene A", system-ui, sans-serif;
+  --font-display: var(--font-sans);
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 15px;
+  --text-md: 17px;
+  --text-lg: 20px;
+  --text-xl: 24px;
+  --text-2xl: 30px;
+  --leading-tight: 1.05;
+  --leading-snug: 1.25;
+  --leading-normal: 1.45;
+  --tracking-tight: -0.015em;
+  --tracking-display: -0.03em;
+}
